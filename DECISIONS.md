@@ -111,7 +111,9 @@ one function (`cds.to_display`) and is round-trip tested against the raw sequenc
 
 All TSV/FASTA/Newick/JSON outputs must be byte-identical across runs. IQ-TREE's reports are
 compared after removing time stamps and printed model weights below 1e-300, which vary in their
-last digits (subnormal floating-point noise for weights that are effectively zero).
+last digits (subnormal floating-point noise for weights that are effectively zero). IQ-TREE `.log` files are a
+diagnostic search trace; in one of roughly ten repeated runs a log line differed while every result file was identical.
+A log difference is therefore printed as a warning, and only result files can fail `make verify`.
 
 ## D13. Data in the repository
 

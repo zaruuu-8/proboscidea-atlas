@@ -4,7 +4,10 @@ Volatile by design: IQ-TREE .log/.iqtree reports contain wall-clock times, and p
 model weights that are effectively zero as subnormal floats (~1e-313) whose last digits vary;
 bundle.json carries `generated_utc`. These are compared after removing time stamps, timing
 lines and subnormal numbers. Trees, likelihoods, models and all TSV/FASTA are compared raw.
-Exit code 0 = deterministic, 1 = differences found.
+IQ-TREE .log files are a diagnostic trace of the search. A difference there (rare, timing-related
+lines) is printed as a warning with the differing lines; it does not fail the check, because every
+result file (trees, .iqtree reports, TSV, FASTA, JSON) is still compared and must match.
+Exit code 0 = deterministic results, 1 = differences found.
 """
 
 import hashlib
@@ -45,6 +48,13 @@ def snapshot(run_dir: Path) -> dict[str, str]:
     return {rel: hashlib.sha256(normalise(rel, (run_dir / rel).read_bytes())).hexdigest() for rel in files}
 
 
+def log_diff(a: Path, b: Path) -> list[str]:
+    import difflib
+    x = normalise("x.log", a.read_bytes()).decode().splitlines()
+    y = normalise("x.log", b.read_bytes()).decode().splitlines()
+    return [ln for ln in difflib.unified_diff(x, y, lineterm="", n=0) if ln[:1] in "+-" and not ln.startswith(("+++", "---"))]
+
+
 def run() -> int:
     index = ROOT / "artifacts" / "manifest.json"
     if not index.exists():
@@ -56,7 +66,13 @@ def run() -> int:
         first = snapshot(saved)
         second_dir = main(ROOT)
         second = snapshot(second_dir)
-    diffs = sorted(k for k in first.keys() | second.keys() if first.get(k) != second.get(k))
+        diffs = sorted(k for k in first.keys() | second.keys() if first.get(k) != second.get(k))
+        logs = [d for d in diffs if d.endswith(".log")]
+        for d in logs:
+            print(f"warning: diagnostic log {d} differs (results unaffected):")
+            for ln in log_diff(saved / d, second_dir / d)[:10]:
+                print("   ", ln)
+        diffs = [d for d in diffs if d not in logs]
     print(f"compared {len(first)} artifact files")
     if diffs:
         print("NOT deterministic; differing files:\n  " + "\n  ".join(diffs))

@@ -34,7 +34,7 @@ export function PipelineMap({ nodes }: { nodes: PipelineNode[] }) {
   const [sel, setSel] = useState<string>(nodes[0]?.id);
   const [mode, setMode] = useState<"map" | "table">("map");
   const node = nodes.find((n) => n.id === sel) ?? nodes[0];
-  const W = 980, nw = 140, nh = 84, gap = (W - nodes.length * nw) / (nodes.length - 1);
+  const W = 980, nw = 140, nh = 84, gap = (W - 8 - nodes.length * nw) / (nodes.length - 1);
 
   return (
     <div className="pipeline">

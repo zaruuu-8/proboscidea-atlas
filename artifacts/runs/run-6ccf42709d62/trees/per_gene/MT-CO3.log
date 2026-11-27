@@ -5,19 +5,19 @@ Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
 Host:    [redacted]
 Command: iqtree2 -s MT-CO3.codon.fasta --prefix MT-CO3 -m MFP -B 1000 --alrt 1000 -o EF632344.1 --seed 20261127 -T 1 --redo --quiet
 Seed:    20261127 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Fri Nov 27 01:36:46 2026
+Time:    Fri Nov 27 01:57:10 2026
 Kernel:  SSE2 - 1 threads (10 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 10 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file MT-CO3.codon.fasta ... Fasta format detected
-Reading fasta file: done in 0.00010705 secs using 86.88% CPU
+Reading fasta file: done in 4.60148e-05 secs using 86.93% CPU
 Alignment most likely contains DNA/RNA sequences
 Alignment has 7 sequences with 783 columns, 41 distinct patterns
 61 parsimony-informative, 61 singleton sites, 661 constant sites
              Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 6.91414e-06 secs using 57.85% CPU
+Analyzing sequences: done in 3.09944e-06 secs using 64.53% CPU
    1  NC_007596.2    0.00%    passed     98.63%
    2  DQ316067.1     0.00%    passed     99.41%
    3  NC_005129.2    0.00%    passed     99.82%
@@ -44,11 +44,11 @@ Warning! Some parameters hit the boundaries
 Base frequencies:  A: 0.275  C: 0.261  G: 0.147  T: 0.318
 Proportion of invariable sites: 0.407
 Gamma shape alpha: 0.357
-Parameters optimization took 1 rounds (0.002 sec)
+Parameters optimization took 1 rounds (0.001 sec)
 
 WARNING: Estimated model parameters are at boundary that can cause numerical instability!
 
-Time for fast ML tree search: 0.010 seconds
+Time for fast ML tree search: 0.004 seconds
 
 NOTE: ModelFinder requires 0 MB RAM!
 ModelFinder will test up to 484 DNA models (sample size: 783 epsilon: 0.100) ...
@@ -151,8 +151,8 @@ Bayesian Information Criterion:         HKY+F+I
 Best-fit model: HKY+F+I chosen according to BIC
 
 All model information printed to MT-CO3.model.gz
-CPU time for ModelFinder: 0.175 seconds (0h:0m:0s)
-Wall-clock time for ModelFinder: 0.178 seconds (0h:0m:0s)
+CPU time for ModelFinder: 0.067 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.068 seconds (0h:0m:0s)
 Generating 1000 samples for ultrafast bootstrap (seed: 20261127)...
 
 NOTE: 0 MB RAM (0 GB) is required!
@@ -166,19 +166,19 @@ Optimal log-likelihood: -1654.155
 Rate parameters:  A-C: 1.00000  A-G: 77.40974  A-T: 1.00000  C-G: 1.00000  C-T: 77.40974  G-T: 1.00000
 Base frequencies:  A: 0.275  C: 0.261  G: 0.147  T: 0.318
 Proportion of invariable sites: 0.769
-Parameters optimization took 5 rounds (0.001 sec)
+Parameters optimization took 5 rounds (0.000 sec)
 Wrote distance file to... 
 Computing ML distances based on estimated model parameters...
-Calculating distance matrix: done in 6.29425e-05 secs using 96.91% CPU
-Computing ML distances took 0.000081 sec (of wall-clock time) 0.000071 sec (of CPU time)
-Setting up auxiliary I and S matrices: done in 1.3113e-05 secs using 83.89% CPU
-Computing RapidNJ tree took 0.000050 sec (of wall-clock time) 0.000039 sec (of CPU time)
+Calculating distance matrix: done in 2.90871e-05 secs using 96.26% CPU
+Computing ML distances took 0.000037 sec (of wall-clock time) 0.000033 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 7.86781e-06 secs using 63.55% CPU
+Computing RapidNJ tree took 0.000022 sec (of wall-clock time) 0.000015 sec (of CPU time)
 Log-likelihood of RapidNJ tree: -1654.155
 --------------------------------------------------------------------
 |             INITIALIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Generating 99 parsimony trees... 0.010 second
-Computing log-likelihood of 36 initial trees ... 0.002 seconds
+Generating 99 parsimony trees... 0.005 second
+Computing log-likelihood of 36 initial trees ... 0.001 seconds
 Current best score: -1654.155
 
 Do NNI search on 20 best initial trees
@@ -190,7 +190,7 @@ UPDATE BEST LOG-LIKELIHOOD: -1654.122
 Iteration 10 / LogL: -1654.124 / Time: 0h:0m:0s
 Iteration 20 / LogL: -1656.709 / Time: 0h:0m:0s
 Finish initializing candidate tree set (3)
-Current best tree score: -1654.122 / CPU time: 0.032
+Current best tree score: -1654.122 / CPU time: 0.014
 Number of iterations: 20
 --------------------------------------------------------------------
 |               OPTIMIZING CANDIDATE TREE SET                      |
@@ -229,23 +229,23 @@ Rate parameters:  A-C: 1.00000  A-G: 100.00000  A-T: 1.00000  C-G: 1.00000  C-T:
 Warning! Some parameters hit the boundaries
 Base frequencies:  A: 0.275  C: 0.261  G: 0.147  T: 0.318
 Proportion of invariable sites: 0.770
-Parameters optimization took 6 rounds (0.001 sec)
+Parameters optimization took 6 rounds (0.000 sec)
 
 WARNING: Estimated model parameters are at boundary that can cause numerical instability!
 
 BEST SCORE FOUND : -1654.004
 
 Testing tree branches by SH-like aLRT with 1000 replicates...
-0.010 sec.
+0.004 sec.
 Creating bootstrap support values...
 Split supports printed to NEXUS file MT-CO3.splits.nex
 Total tree length: 0.886
 
 Total number of iterations: 102
-CPU time used for tree search: 0.267 sec (0h:0m:0s)
-Wall-clock time used for tree search: 0.271 sec (0h:0m:0s)
-Total CPU time used: 0.472 sec (0h:0m:0s)
-Total wall-clock time used: 0.482 sec (0h:0m:0s)
+CPU time used for tree search: 0.108 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.109 sec (0h:0m:0s)
+Total CPU time used: 0.186 sec (0h:0m:0s)
+Total wall-clock time used: 0.190 sec (0h:0m:0s)
 
 Computing bootstrap consensus tree...
 Reading input file MT-CO3.splits.nex...
@@ -264,4 +264,4 @@ Ultrafast bootstrap approximation results written to:
   Consensus tree:                MT-CO3.contree
   Screen log file:               MT-CO3.log
 
-Date and Time: Fri Nov 27 01:36:47 2026
+Date and Time: Fri Nov 27 01:57:10 2026

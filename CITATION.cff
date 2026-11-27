@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the original data studies listed in SOURCES.md."
+title: "Proboscidea Atlas: reproducible comparative mitochondrial genomics of mammoths and elephants"
+type: software
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - name: "Project Owner (replace with your name)"
+keywords: [mitochondrial genomics, phylogenetics, Mammuthus, Elephas, Loxodonta, reproducibility]
+references:
+  - type: article
+    title: "Proboscidean mitogenomics: chronology and mode of elephant evolution using mastodon as outgroup"
+    authors: [{family-names: Rohland, given-names: Nadin}]
+    journal: PLoS Biology
+    year: 2007
+    doi: 10.1371/journal.pbio.0050207

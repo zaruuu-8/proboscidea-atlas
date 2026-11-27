@@ -5,19 +5,19 @@ Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
 Host:    [redacted]
 Command: iqtree2 -s MT-ATP6.codon.fasta --prefix MT-ATP6 -m MFP -B 1000 --alrt 1000 -o EF632344.1 --seed 20261127 -T 1 --redo --quiet
 Seed:    20261127 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Fri Nov 27 01:36:46 2026
+Time:    Fri Nov 27 01:57:10 2026
 Kernel:  SSE2 - 1 threads (10 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 10 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file MT-ATP6.codon.fasta ... Fasta format detected
-Reading fasta file: done in 8.79765e-05 secs using 87.52% CPU
+Reading fasta file: done in 4.1008e-05 secs using 85.35% CPU
 Alignment most likely contains DNA/RNA sequences
 Alignment has 7 sequences with 666 columns, 38 distinct patterns
 49 parsimony-informative, 82 singleton sites, 535 constant sites
              Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 6.91414e-06 secs using 72.32% CPU
+Analyzing sequences: done in 2.86102e-06 secs using 69.91% CPU
    1  NC_007596.2    0.00%    passed     97.44%
    2  DQ316067.1     0.00%    passed     97.44%
    3  NC_005129.2    0.00%    passed     95.87%
@@ -41,8 +41,8 @@ Rate parameters:  A-C: 1.95489  A-G: 30.40971  A-T: 1.26436  C-G: 2.04046  C-T: 
 Base frequencies:  A: 0.307  C: 0.274  G: 0.118  T: 0.301
 Proportion of invariable sites: 0.402
 Gamma shape alpha: 17.463
-Parameters optimization took 1 rounds (0.001 sec)
-Time for fast ML tree search: 0.007 seconds
+Parameters optimization took 1 rounds (0.000 sec)
+Time for fast ML tree search: 0.003 seconds
 
 NOTE: ModelFinder requires 0 MB RAM!
 ModelFinder will test up to 484 DNA models (sample size: 666 epsilon: 0.100) ...
@@ -168,8 +168,8 @@ Bayesian Information Criterion:         HKY+F
 Best-fit model: HKY+F chosen according to BIC
 
 All model information printed to MT-ATP6.model.gz
-CPU time for ModelFinder: 0.091 seconds (0h:0m:0s)
-Wall-clock time for ModelFinder: 0.094 seconds (0h:0m:0s)
+CPU time for ModelFinder: 0.036 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.037 seconds (0h:0m:0s)
 Generating 1000 samples for ultrafast bootstrap (seed: 20261127)...
 
 NOTE: 0 MB RAM (0 GB) is required!
@@ -183,16 +183,16 @@ Base frequencies:  A: 0.307  C: 0.274  G: 0.118  T: 0.301
 Parameters optimization took 3 rounds (0.000 sec)
 Wrote distance file to... 
 Computing ML distances based on estimated model parameters...
-Calculating distance matrix: done in 6.69956e-05 secs using 97.02% CPU
-Computing ML distances took 0.000086 sec (of wall-clock time) 0.000077 sec (of CPU time)
-Setting up auxiliary I and S matrices: done in 1.5974e-05 secs using 75.12% CPU
-Computing RapidNJ tree took 0.000048 sec (of wall-clock time) 0.000033 sec (of CPU time)
+Calculating distance matrix: done in 3.09944e-05 secs using 96.79% CPU
+Computing ML distances took 0.000039 sec (of wall-clock time) 0.000036 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 5.96046e-06 secs using 83.89% CPU
+Computing RapidNJ tree took 0.000019 sec (of wall-clock time) 0.000013 sec (of CPU time)
 Log-likelihood of RapidNJ tree: -1488.355
 --------------------------------------------------------------------
 |             INITIALIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Generating 99 parsimony trees... 0.010 second
-Computing log-likelihood of 36 initial trees ... 0.002 seconds
+Generating 99 parsimony trees... 0.005 second
+Computing log-likelihood of 36 initial trees ... 0.001 seconds
 Current best score: -1488.354
 
 Do NNI search on 20 best initial trees
@@ -201,7 +201,7 @@ BETTER TREE FOUND at iteration 1: -1488.299
 Iteration 10 / LogL: -1488.299 / Time: 0h:0m:0s
 Iteration 20 / LogL: -1488.299 / Time: 0h:0m:0s
 Finish initializing candidate tree set (1)
-Current best tree score: -1488.299 / CPU time: 0.029
+Current best tree score: -1488.299 / CPU time: 0.013
 Number of iterations: 20
 --------------------------------------------------------------------
 |               OPTIMIZING CANDIDATE TREE SET                      |
@@ -326,20 +326,20 @@ Estimate model parameters (epsilon = 0.010)
 Optimal log-likelihood: -1481.056
 Rate parameters:  A-C: 1.00000  A-G: 42.87068  A-T: 1.00000  C-G: 1.00000  C-T: 42.87068  G-T: 1.00000
 Base frequencies:  A: 0.307  C: 0.274  G: 0.118  T: 0.301
-Parameters optimization took 99 rounds (0.013 sec)
+Parameters optimization took 99 rounds (0.006 sec)
 BEST SCORE FOUND : -1481.056
 
 Testing tree branches by SH-like aLRT with 1000 replicates...
-0.010 sec.
+0.004 sec.
 Creating bootstrap support values...
 Split supports printed to NEXUS file MT-ATP6.splits.nex
 Total tree length: 0.246
 
 Total number of iterations: 102
-CPU time used for tree search: 0.223 sec (0h:0m:0s)
-Wall-clock time used for tree search: 0.228 sec (0h:0m:0s)
-Total CPU time used: 0.354 sec (0h:0m:0s)
-Total wall-clock time used: 0.364 sec (0h:0m:0s)
+CPU time used for tree search: 0.090 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.091 sec (0h:0m:0s)
+Total CPU time used: 0.142 sec (0h:0m:0s)
+Total wall-clock time used: 0.145 sec (0h:0m:0s)
 
 Computing bootstrap consensus tree...
 Reading input file MT-ATP6.splits.nex...
@@ -358,4 +358,4 @@ Ultrafast bootstrap approximation results written to:
   Consensus tree:                MT-ATP6.contree
   Screen log file:               MT-ATP6.log
 
-Date and Time: Fri Nov 27 01:36:46 2026
+Date and Time: Fri Nov 27 01:57:10 2026

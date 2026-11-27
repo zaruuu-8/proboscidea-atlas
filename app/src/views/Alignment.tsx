@@ -53,7 +53,16 @@ function Explorer({ g, route }: { g: GeneBundle; route: Route }) {
   const setParam = (p: Record<string, string | number | undefined>) =>
     navigate("alignment", { gene: g.gene, mode, col: sel !== null ? sel + 1 : undefined, var: onlyVar ? 1 : undefined, ...p });
 
-  useEffect(() => { setStart(0); }, [onlyVar, mode]);
+  // Reset the window when the column set changes, but not on first mount (keeps deep links like ?col=455).
+  const prevKey = useRef(`${onlyVar}|${mode}`);
+  useEffect(() => {
+    const key = `${onlyVar}|${mode}`;
+    if (prevKey.current === key) return;
+    prevKey.current = key;
+    const idx = sel === null ? -1 : columns.indexOf(sel);
+    setStart(idx >= 0 ? Math.max(0, idx - Math.floor(perView / 3)) : 0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [onlyVar, mode]);
   const ref = b.reference.accession;
   const summary = b.gene_summary.find((s) => s.gene === g.gene);
   const gridRef = useRef<HTMLDivElement>(null);
@@ -133,8 +142,8 @@ function Explorer({ g, route }: { g: GeneBundle; route: Route }) {
             <div className="msa-head" aria-hidden="true">{ref} position</div>
             {visible.map((c, i) => {
               const gpos = g.coords[ref][c];
-              return <div key={c} className="msa-ruler" style={{ gridColumn: mode === "aa" ? undefined : "span 3" }} aria-hidden="true">
-                {gpos && (onlyVar || i % (mode === "aa" ? 10 : 4) === 0) ? <span style={{ writingMode: zoom === "s" || mode === "aa" ? "vertical-rl" : undefined, transform: "rotate(180deg)", fontSize: 9 }}>{gpos[0]}</span> : ""}
+              return <div key={c} className="msa-ruler" style={{ gridColumn: mode === "aa" ? undefined : "span 3", height: 36, overflow: "visible" }} aria-hidden="true">
+                {gpos && (onlyVar || i % (mode === "aa" ? 10 : 4) === 0) ? <span style={{ writingMode: "vertical-rl", transform: "rotate(180deg)", fontSize: 9, whiteSpace: "nowrap" }}>{gpos[0]}</span> : ""}
               </div>;
             })}
             {g.accessions.map((a, ri) => (
@@ -225,7 +234,7 @@ function SiteDrawer({ g, col0, onClose }: { g: GeneBundle; col0: number; onClose
       <div className="table-wrap">
         <table>
           <caption className="visually-hidden">Observed residues and codons at this column</caption>
-          <thead><tr><th>Record</th><th>AA</th><th>Codon</th><th className="num">Residue</th><th>Genomic (1-based)</th></tr></thead>
+          <thead><tr><th>Record</th><th>AA</th><th>Codon</th><th className="num">Residue</th><th title="1-based genomic coordinates in this record">Position</th></tr></thead>
           <tbody>
             {d.rows.map((r) => (
               <tr key={r.accession}>
