@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "run_id": "run-6ccf42709d62",
-  "generated_utc": "2026-11-27T00:30:53Z",
+  "generated_utc": "2026-11-27T00:36:54Z",
   "tools": {
     "python": "3.12.16",
     "biopython": "1.88",
@@ -49,7 +49,7 @@
     "alignments/MT-ND5.codon.fasta": "ff686a04c335494ad80a9d4f507d4dac6fa834b9f83abeeb3c643a5c5afc5b8d",
     "alignments/MT-ND6.aa.fasta": "e6c6a83555ccb50c0d594f6a24e73c8e29daba99ca247dd2e297795177cdf06f",
     "alignments/MT-ND6.codon.fasta": "af6e45715024f24d285a31f65dd28969146742b344b1c5e8a1ff8e660c8e2956",
-    "bundle/bundle.json": "399b2192ccce20055c0fbfe240f757f63fe1a4f52f1ec4f9835005e6eb42cbf5",
+    "bundle/bundle.json": "2dbfe781477a1693b07a7b6eb5ae88cc85b1370eb9edd2e10ea8ab54e42df87a",
     "bundle/genes/MT-ATP6.json": "a5396a3efd92ae0b66cb197e48b0398871d541434a985d62394e7c835a988499",
     "bundle/genes/MT-ATP8.json": "4868ad34b098fb0766cbd1b67b363f68942cdce9df5ecdbc4b1e3d1bbefcc1f9",
     "bundle/genes/MT-CO1.json": "ef78323ee79c2ad5210b2a7c3048ad2eae2715d8cef812b804c459632b63d934",
@@ -102,8 +102,8 @@
     "tree_nj.nwk": "fed453650e4f42ca2f110d586112563379bf2909a120232ce74aa935afda8b6d",
     "trees/concat.best_scheme.nex": "409c6f078b2e177f43de1110d747d4eb23b98e4981fa3924a49fb8009eeedfdd",
     "trees/concat.contree": "b2d4ed8a5518967f32f9658de95031610eee5919de1e6af807f9ce84c8cdee73",
-    "trees/concat.iqtree": "a2a42dbaf0f7b3a2c9c436ef7409d446631d556ef7e2fdba9c681f12b34e28ad",
-    "trees/concat.log": "1cdb52e3d003cdc55e77c9884a2b0f237ed34093119fd254a78ea3647e475e73",
+    "trees/concat.iqtree": "7ab1f45190d8a820752c68a8e67c742146ecc94153f135356bf9f34ab6dfbeca",
+    "trees/concat.log": "683bb77c73b441dd653a2cc66fd6fc563e3cd054810c6ae93785fa341a24f6a9",
     "trees/concat.treefile": "25c34e70be07893ff1a0ce958d00f25d18fc5ced5cf1abe727c4f9944fb80628",
     "trees/concatenated.codon.fasta": "63652a36ba266efc6bc67288051209034d72f2093d55114cf7554d6edd87879b",
     "trees/partitions.nex": "b581beb6fe00b92e4e7d75bad8b4c8d68a9b85bf37ff0385a8fdf8ad1761c9ea",

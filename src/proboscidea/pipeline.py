@@ -466,7 +466,6 @@ class Run:
                                                  "parsimony_informative": trees["concatenated"]["parsimony_informative"],
                                                  "log_likelihood": trees["concatenated"]["log_likelihood"]}},
         ]
-        downloads = sorted(k for k in self.files if not k.startswith("trees/per_gene/") or k.endswith(".nwk"))
         bundle = {
             "schema_version": SCHEMA_VERSION, "run_id": run_id,
             "generated_utc": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -476,7 +475,7 @@ class Run:
             "records": record_rows, "genes_table": gene_rows, "loci_status": loci_status, "genes": genes,
             "gene_summary": gene_summary, "identity": ident_rows, "pipeline": pipeline_nodes,
             "trees": trees, "extraction_problems": extraction_problems,
-            "aa_variants": aa_rows, "downloads": downloads,
+            "aa_variants": aa_rows,
         }
         self.write_json("bundle/bundle.json", bundle)
         self.write_json("bundle/variants.json", {"columns": list(variant_rows[0]), "rows": [list(r.values()) for r in variant_rows]})
@@ -521,7 +520,10 @@ def publish(run_dir: Path, dest: Path) -> None:
             (files / Path(rel).parent).mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, files / rel)
     for sub in ["alignments", "trees/per_gene"]:
-        for src in (run_dir / sub).glob("*"):
+        for src in sorted((run_dir / sub).glob("*")):
             if src.suffix in {".fasta", ".nwk"}:
                 (files / sub).mkdir(parents=True, exist_ok=True)
                 shutil.copy2(src, files / sub / src.name)
+    index = [{"path": str(f.relative_to(files)), "bytes": f.stat().st_size, "sha256": sha256_bytes(f.read_bytes())}
+             for f in sorted(files.rglob("*")) if f.is_file()]
+    (files / "index.json").write_text(json.dumps(index, indent=1) + "\n")

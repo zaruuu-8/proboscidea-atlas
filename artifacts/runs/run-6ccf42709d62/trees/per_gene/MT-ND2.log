@@ -5,19 +5,19 @@ Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
 Host:    [redacted]
 Command: iqtree2 -s MT-ND2.codon.fasta --prefix MT-ND2 -m MFP -B 1000 --alrt 1000 -o EF632344.1 --seed 20261127 -T 1 --redo --quiet
 Seed:    20261127 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Fri Nov 27 01:32:29 2026
+Time:    Fri Nov 27 01:36:44 2026
 Kernel:  SSE2 - 1 threads (10 CPU cores detected)
 
 HINT: Use -nt option to specify number of threads because your CPU has 10 cores!
 HINT: -nt AUTO will automatically determine the best number of threads to use.
 
 Reading alignment file MT-ND2.codon.fasta ... Fasta format detected
-Reading fasta file: done in 5.60284e-05 secs using 89.24% CPU
+Reading fasta file: done in 0.000135899 secs using 88.3% CPU
 Alignment most likely contains DNA/RNA sequences
 Alignment has 7 sequences with 1041 columns, 46 distinct patterns
 90 parsimony-informative, 89 singleton sites, 862 constant sites
              Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 3.09944e-06 secs using 64.53% CPU
+Analyzing sequences: done in 7.15256e-06 secs using 69.91% CPU
    1  NC_007596.2    0.00%    passed     98.73%
    2  DQ316067.1     0.00%    passed     98.19%
    3  NC_005129.2    0.00%    passed     94.80%
@@ -42,11 +42,11 @@ Rate parameters:  A-C: 4.22825  A-G: 99.99945  A-T: 3.14019  C-G: 6.71074  C-T: 
 Base frequencies:  A: 0.373  C: 0.274  G: 0.087  T: 0.266
 Proportion of invariable sites: 0.404
 Gamma shape alpha: 0.885
-Parameters optimization took 1 rounds (0.000 sec)
+Parameters optimization took 1 rounds (0.001 sec)
 
 WARNING: Estimated model parameters are at boundary that can cause numerical instability!
 
-Time for fast ML tree search: 0.003 seconds
+Time for fast ML tree search: 0.012 seconds
 
 NOTE: ModelFinder requires 0 MB RAM!
 ModelFinder will test up to 484 DNA models (sample size: 1041 epsilon: 0.100) ...
@@ -149,8 +149,8 @@ Bayesian Information Criterion:         HKY+F+G4
 Best-fit model: HKY+F+G4 chosen according to BIC
 
 All model information printed to MT-ND2.model.gz
-CPU time for ModelFinder: 0.062 seconds (0h:0m:0s)
-Wall-clock time for ModelFinder: 0.063 seconds (0h:0m:0s)
+CPU time for ModelFinder: 0.142 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.151 seconds (0h:0m:0s)
 Generating 1000 samples for ultrafast bootstrap (seed: 20261127)...
 
 NOTE: 0 MB RAM (0 GB) is required!
@@ -171,19 +171,19 @@ Optimal log-likelihood: -2192.297
 Rate parameters:  A-C: 1.00000  A-G: 29.81958  A-T: 1.00000  C-G: 1.00000  C-T: 29.81958  G-T: 1.00000
 Base frequencies:  A: 0.373  C: 0.274  G: 0.087  T: 0.266
 Gamma shape alpha: 0.193
-Parameters optimization took 12 rounds (0.003 sec)
+Parameters optimization took 12 rounds (0.006 sec)
 Wrote distance file to... 
 Computing ML distances based on estimated model parameters...
-Calculating distance matrix: done in 9.39369e-05 secs using 97.94% CPU
-Computing ML distances took 0.000106 sec (of wall-clock time) 0.000098 sec (of CPU time)
-Setting up auxiliary I and S matrices: done in 6.91414e-06 secs using 72.32% CPU
-Computing RapidNJ tree took 0.000022 sec (of wall-clock time) 0.000015 sec (of CPU time)
+Calculating distance matrix: done in 0.000194073 secs using 98.93% CPU
+Computing ML distances took 0.000218 sec (of wall-clock time) 0.000208 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 1.40667e-05 secs using 71.09% CPU
+Computing RapidNJ tree took 0.000045 sec (of wall-clock time) 0.000032 sec (of CPU time)
 Log-likelihood of RapidNJ tree: -2192.299
 --------------------------------------------------------------------
 |             INITIALIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Generating 99 parsimony trees... 0.005 second
-Computing log-likelihood of 37 initial trees ... 0.002 seconds
+Generating 99 parsimony trees... 0.011 second
+Computing log-likelihood of 37 initial trees ... 0.003 seconds
 Current best score: -2192.297
 
 Do NNI search on 20 best initial trees
@@ -194,7 +194,7 @@ UPDATE BEST LOG-LIKELIHOOD: -2192.279
 Iteration 10 / LogL: -2192.279 / Time: 0h:0m:0s
 Iteration 20 / LogL: -2192.385 / Time: 0h:0m:0s
 Finish initializing candidate tree set (2)
-Current best tree score: -2192.279 / CPU time: 0.025
+Current best tree score: -2192.279 / CPU time: 0.054
 Number of iterations: 20
 --------------------------------------------------------------------
 |               OPTIMIZING CANDIDATE TREE SET                      |
@@ -237,16 +237,16 @@ Parameters optimization took 1 rounds (0.000 sec)
 BEST SCORE FOUND : -2192.272
 
 Testing tree branches by SH-like aLRT with 1000 replicates...
-0.005 sec.
+0.011 sec.
 Creating bootstrap support values...
 Split supports printed to NEXUS file MT-ND2.splits.nex
 Total tree length: 0.342
 
 Total number of iterations: 103
-CPU time used for tree search: 0.150 sec (0h:0m:0s)
-Wall-clock time used for tree search: 0.151 sec (0h:0m:0s)
-Total CPU time used: 0.227 sec (0h:0m:0s)
-Total wall-clock time used: 0.230 sec (0h:0m:0s)
+CPU time used for tree search: 0.345 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.351 sec (0h:0m:0s)
+Total CPU time used: 0.522 sec (0h:0m:0s)
+Total wall-clock time used: 0.538 sec (0h:0m:0s)
 
 Computing bootstrap consensus tree...
 Reading input file MT-ND2.splits.nex...
@@ -265,4 +265,4 @@ Ultrafast bootstrap approximation results written to:
   Consensus tree:                MT-ND2.contree
   Screen log file:               MT-ND2.log
 
-Date and Time: Fri Nov 27 01:32:29 2026
+Date and Time: Fri Nov 27 01:36:45 2026

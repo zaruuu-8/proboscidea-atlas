@@ -1,0 +1,332 @@
+[
+ {
+  "path": "aa_variants.tsv",
+  "bytes": 47869,
+  "sha256": "95f8cfffa1de071ca06f9724d702dc81643fa1c3b72cab6255a3bc259224a0f9"
+ },
+ {
+  "path": "alignments/MT-ATP6.aa.fasta",
+  "bytes": 1669,
+  "sha256": "d41463604459463e9cb6d041c40b0016d9588843cf29c9d62ab07c15f33fc485"
+ },
+ {
+  "path": "alignments/MT-ATP6.codon.fasta",
+  "bytes": 4833,
+  "sha256": "176c9adee49d7765487983da7137acf75b2fd4d5fb3cc5faf941c926bd4798f5"
+ },
+ {
+  "path": "alignments/MT-ATP8.aa.fasta",
+  "bytes": 570,
+  "sha256": "0050ae6f2084fca41275bdb9f3fd082c7ee35382e292b5c6b8cd041e43715837"
+ },
+ {
+  "path": "alignments/MT-ATP8.codon.fasta",
+  "bytes": 1522,
+  "sha256": "4e7087996a1e795218080725c054ddb9560e56c7aa1369f6effa8cccc13fb673"
+ },
+ {
+  "path": "alignments/MT-CO1.aa.fasta",
+  "bytes": 3755,
+  "sha256": "b76579a011c9f4215c9e779a71c6f32ef99435b2830c0e4c3079769106e795be"
+ },
+ {
+  "path": "alignments/MT-CO1.codon.fasta",
+  "bytes": 11084,
+  "sha256": "449665d10733d3be2a452c59ab82646d9ad55f81a5093c128592c63b39075535"
+ },
+ {
+  "path": "alignments/MT-CO2.aa.fasta",
+  "bytes": 1711,
+  "sha256": "e3d97781b2095cbfbff5a22ec313c5f85890bb12a49a04868f709a7223170ce3"
+ },
+ {
+  "path": "alignments/MT-CO2.codon.fasta",
+  "bytes": 4959,
+  "sha256": "58c74fd1a0c1d48c0576231df84dbba39e066132a7583cf3b4038f58cb763fe4"
+ },
+ {
+  "path": "alignments/MT-CO3.aa.fasta",
+  "bytes": 1949,
+  "sha256": "30ebe5d97d05caa7b21462685d7d618e75e9dbea002d6a07e54383ca78a39faa"
+ },
+ {
+  "path": "alignments/MT-CO3.codon.fasta",
+  "bytes": 5666,
+  "sha256": "f50f1b4919182f8046ccdee8a9251d4104c0e5a4b3f604bb20ff97b482442b40"
+ },
+ {
+  "path": "alignments/MT-CYB.aa.fasta",
+  "bytes": 2782,
+  "sha256": "390e0b96911af8ca746ea2127a9f1984dbf7a9b86daa2cad46d726ff5585e5b2"
+ },
+ {
+  "path": "alignments/MT-CYB.codon.fasta",
+  "bytes": 8158,
+  "sha256": "657203b6487c1889f163dac13d8e1726d900efac11205d07d58e53b95d58ef78"
+ },
+ {
+  "path": "alignments/MT-ND1.aa.fasta",
+  "bytes": 2355,
+  "sha256": "e27e22bc9ccd66aa859b0a7496e411d04447877c6f2b3d16fbc77fae7df7da77"
+ },
+ {
+  "path": "alignments/MT-ND1.codon.fasta",
+  "bytes": 6877,
+  "sha256": "125377fe06d331be0c9e5b87af06a0dc6b11b80bbeef9ab7dbdf00ebb951c0aa"
+ },
+ {
+  "path": "alignments/MT-ND2.aa.fasta",
+  "bytes": 2558,
+  "sha256": "8f0a5ef6dab565364ee1db9adccf93b87d1937a6508e373fcfad8281125dbb15"
+ },
+ {
+  "path": "alignments/MT-ND2.codon.fasta",
+  "bytes": 7500,
+  "sha256": "60acac76eaf5462cd36200b580bf3307f7b9ca922cfb1c67bf369df048e0f16b"
+ },
+ {
+  "path": "alignments/MT-ND3.aa.fasta",
+  "bytes": 920,
+  "sha256": "0f7c41f3ae09609931796c825cd62ac7f7ee1bfeee92c1c1ed2cc65ca24b34a8"
+ },
+ {
+  "path": "alignments/MT-ND3.codon.fasta",
+  "bytes": 2586,
+  "sha256": "ce9ddf1fd9befb8d8fc217a2b381ed887ec18df82eccd973ee2cb16ae2f3481e"
+ },
+ {
+  "path": "alignments/MT-ND4.aa.fasta",
+  "bytes": 3356,
+  "sha256": "5cbd072a64f72bd85c3ce2aa50d524a2d0df880a7f9637ea633b4040ba81153d"
+ },
+ {
+  "path": "alignments/MT-ND4.codon.fasta",
+  "bytes": 9887,
+  "sha256": "4116178b8212a9b5437ed44687ce8c9de2b6ef4b32f363ef5e94ca9a172563da"
+ },
+ {
+  "path": "alignments/MT-ND4L.aa.fasta",
+  "bytes": 787,
+  "sha256": "b9fb34e3c3abc5542a47b8f9a5532585e2bf8d000cbc1a286d7bf7e8e339fc67"
+ },
+ {
+  "path": "alignments/MT-ND4L.codon.fasta",
+  "bytes": 2180,
+  "sha256": "068627e3432068585d8cfbaa5f0da50a46f69276149c8dc2f3cbf90098b8d241"
+ },
+ {
+  "path": "alignments/MT-ND5.aa.fasta",
+  "bytes": 4406,
+  "sha256": "0c7e2cfda3a543c6279e09ca0ffd8f602eda696ceccf6e113649bb8ab3e364e9"
+ },
+ {
+  "path": "alignments/MT-ND5.codon.fasta",
+  "bytes": 13030,
+  "sha256": "ff686a04c335494ad80a9d4f507d4dac6fa834b9f83abeeb3c643a5c5afc5b8d"
+ },
+ {
+  "path": "alignments/MT-ND6.aa.fasta",
+  "bytes": 1333,
+  "sha256": "e6c6a83555ccb50c0d594f6a24e73c8e29daba99ca247dd2e297795177cdf06f"
+ },
+ {
+  "path": "alignments/MT-ND6.codon.fasta",
+  "bytes": 3825,
+  "sha256": "af6e45715024f24d285a31f65dd28969146742b344b1c5e8a1ff8e660c8e2956"
+ },
+ {
+  "path": "coordinate_map.tsv",
+  "bytes": 1329197,
+  "sha256": "ca217f1c61afcf7bd2d57c6e65fa9d12404fe8b6f8ee0525ee75ab5ae1883407"
+ },
+ {
+  "path": "gene_summary.tsv",
+  "bytes": 1027,
+  "sha256": "935a04be3c5d580d86f79db21e1581926fc26670a29facfb9b050b28759d553d"
+ },
+ {
+  "path": "genes.tsv",
+  "bytes": 15661,
+  "sha256": "95ac9e875a6dcc0695adef520bf8725dd44adeae7804ba61aee3f5b4bd18d27e"
+ },
+ {
+  "path": "identity_matrix.tsv",
+  "bytes": 52946,
+  "sha256": "40d85467fcb7a17e2d47376b2f2cdfe28429316e9e2b6dd6589ed49a6698be64"
+ },
+ {
+  "path": "manifest.json",
+  "bytes": 12524,
+  "sha256": "a33cc067ab19fb7070a844ee9d2e09bd87ca7eac7e2927abba17995bb33f6592"
+ },
+ {
+  "path": "records.tsv",
+  "bytes": 5199,
+  "sha256": "38574ce223cc5f0dc929c79a58215e60146323245c556badb4c03c085140e62b"
+ },
+ {
+  "path": "sensitivity/tree_dugong.nwk",
+  "bytes": 270,
+  "sha256": "8c217b6b78937b10adc3d073e856d4a659297c9439d28e07455de4fecdca5572"
+ },
+ {
+  "path": "tree.nwk",
+  "bytes": 273,
+  "sha256": "b0e8f3dd1147fd878d028c8d9f081016d1335dedf196ad264158981a4e62126a"
+ },
+ {
+  "path": "tree_nj.nwk",
+  "bytes": 269,
+  "sha256": "fed453650e4f42ca2f110d586112563379bf2909a120232ce74aa935afda8b6d"
+ },
+ {
+  "path": "trees/concat.iqtree",
+  "bytes": 8997,
+  "sha256": "7ab1f45190d8a820752c68a8e67c742146ecc94153f135356bf9f34ab6dfbeca"
+ },
+ {
+  "path": "trees/concatenated.codon.fasta",
+  "bytes": 81028,
+  "sha256": "63652a36ba266efc6bc67288051209034d72f2093d55114cf7554d6edd87879b"
+ },
+ {
+  "path": "trees/partitions.nex",
+  "bytes": 415,
+  "sha256": "b581beb6fe00b92e4e7d75bad8b4c8d68a9b85bf37ff0385a8fdf8ad1761c9ea"
+ },
+ {
+  "path": "trees/per_gene/MT-ATP6.codon.fasta",
+  "bytes": 4833,
+  "sha256": "176c9adee49d7765487983da7137acf75b2fd4d5fb3cc5faf941c926bd4798f5"
+ },
+ {
+  "path": "trees/per_gene/MT-ATP6.rooted.nwk",
+  "bytes": 267,
+  "sha256": "21e32807835322683a96e570c5be4eeba0e9e60e6464a491bb2b04c0b9344dbe"
+ },
+ {
+  "path": "trees/per_gene/MT-ATP8.codon.fasta",
+  "bytes": 1522,
+  "sha256": "4e7087996a1e795218080725c054ddb9560e56c7aa1369f6effa8cccc13fb673"
+ },
+ {
+  "path": "trees/per_gene/MT-ATP8.rooted.nwk",
+  "bytes": 266,
+  "sha256": "75a2fc72142acddfa0bf5e69008097df890331e039dde041c9af87a6d082ff6b"
+ },
+ {
+  "path": "trees/per_gene/MT-CO1.codon.fasta",
+  "bytes": 11084,
+  "sha256": "449665d10733d3be2a452c59ab82646d9ad55f81a5093c128592c63b39075535"
+ },
+ {
+  "path": "trees/per_gene/MT-CO1.rooted.nwk",
+  "bytes": 262,
+  "sha256": "a2fd801cf9f47b7d23209d0ad534a17f88a17736673461e827c81b3873aa11c6"
+ },
+ {
+  "path": "trees/per_gene/MT-CO2.codon.fasta",
+  "bytes": 4959,
+  "sha256": "58c74fd1a0c1d48c0576231df84dbba39e066132a7583cf3b4038f58cb763fe4"
+ },
+ {
+  "path": "trees/per_gene/MT-CO2.rooted.nwk",
+  "bytes": 247,
+  "sha256": "8910fd44c37dd8ec6549b614668775771a5874c700038da083b11cafe87df858"
+ },
+ {
+  "path": "trees/per_gene/MT-CO3.codon.fasta",
+  "bytes": 5666,
+  "sha256": "f50f1b4919182f8046ccdee8a9251d4104c0e5a4b3f604bb20ff97b482442b40"
+ },
+ {
+  "path": "trees/per_gene/MT-CO3.rooted.nwk",
+  "bytes": 246,
+  "sha256": "431093680564f68cbbcaa1701a89817671cc3a88d4591cf550614188d1c1cb02"
+ },
+ {
+  "path": "trees/per_gene/MT-CYB.codon.fasta",
+  "bytes": 8158,
+  "sha256": "657203b6487c1889f163dac13d8e1726d900efac11205d07d58e53b95d58ef78"
+ },
+ {
+  "path": "trees/per_gene/MT-CYB.rooted.nwk",
+  "bytes": 249,
+  "sha256": "9e2f8d5592c59767588f3261367633c0961200f945052dce8ed99c53a955c75a"
+ },
+ {
+  "path": "trees/per_gene/MT-ND1.codon.fasta",
+  "bytes": 6877,
+  "sha256": "125377fe06d331be0c9e5b87af06a0dc6b11b80bbeef9ab7dbdf00ebb951c0aa"
+ },
+ {
+  "path": "trees/per_gene/MT-ND1.rooted.nwk",
+  "bytes": 255,
+  "sha256": "46568aa4979e5ee5a91911c7e07119855c25ad72ac47309fa7e9697813795028"
+ },
+ {
+  "path": "trees/per_gene/MT-ND2.codon.fasta",
+  "bytes": 7500,
+  "sha256": "60acac76eaf5462cd36200b580bf3307f7b9ca922cfb1c67bf369df048e0f16b"
+ },
+ {
+  "path": "trees/per_gene/MT-ND2.rooted.nwk",
+  "bytes": 250,
+  "sha256": "bfdd795027a7465a40430878b576055c2ae5e38a7d3dee5bfa2b577f48707405"
+ },
+ {
+  "path": "trees/per_gene/MT-ND3.codon.fasta",
+  "bytes": 2586,
+  "sha256": "ce9ddf1fd9befb8d8fc217a2b381ed887ec18df82eccd973ee2cb16ae2f3481e"
+ },
+ {
+  "path": "trees/per_gene/MT-ND3.rooted.nwk",
+  "bytes": 245,
+  "sha256": "2ec62e3fe5d96e6264e6a5d5594c5f70cf116647774f2f9760d505cc59f9b24e"
+ },
+ {
+  "path": "trees/per_gene/MT-ND4.codon.fasta",
+  "bytes": 9887,
+  "sha256": "4116178b8212a9b5437ed44687ce8c9de2b6ef4b32f363ef5e94ca9a172563da"
+ },
+ {
+  "path": "trees/per_gene/MT-ND4.rooted.nwk",
+  "bytes": 269,
+  "sha256": "a866afd0cf15440b5a94ef2f977c4526259aa6fce2ca33d10ee9ceec74a1c7d4"
+ },
+ {
+  "path": "trees/per_gene/MT-ND4L.codon.fasta",
+  "bytes": 2180,
+  "sha256": "068627e3432068585d8cfbaa5f0da50a46f69276149c8dc2f3cbf90098b8d241"
+ },
+ {
+  "path": "trees/per_gene/MT-ND4L.rooted.nwk",
+  "bytes": 237,
+  "sha256": "1b2cc62ed882f19d369001e9dd1b426c71d400503ea41095bbfb21fc6f82f4e3"
+ },
+ {
+  "path": "trees/per_gene/MT-ND5.codon.fasta",
+  "bytes": 13030,
+  "sha256": "ff686a04c335494ad80a9d4f507d4dac6fa834b9f83abeeb3c643a5c5afc5b8d"
+ },
+ {
+  "path": "trees/per_gene/MT-ND5.rooted.nwk",
+  "bytes": 255,
+  "sha256": "3c8fa9b12c0fbaf1ba7a5fd7a416695fb7232814afaa97ecdd1bf70da067c210"
+ },
+ {
+  "path": "trees/per_gene/MT-ND6.codon.fasta",
+  "bytes": 3825,
+  "sha256": "af6e45715024f24d285a31f65dd28969146742b344b1c5e8a1ff8e660c8e2956"
+ },
+ {
+  "path": "trees/per_gene/MT-ND6.rooted.nwk",
+  "bytes": 258,
+  "sha256": "cbdfddfb7ab5e7b622468cb31b608f49f5742a9f3026666dbf90105ad7289ca5"
+ },
+ {
+  "path": "variants.tsv",
+  "bytes": 375274,
+  "sha256": "caef4dc68dac38fdec5c68b3f72aeed121259c149ec8cbae891d1a526e17557a"
+ }
+]
