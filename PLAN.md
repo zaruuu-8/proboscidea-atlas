@@ -48,6 +48,13 @@ command, a test or a browser inspection, not by assertion. Status is updated in 
 | CI | GitHub Actions workflow: Python tests, frontend tests, production build |
 | Deployment | Static build verified locally; public deployment only with owner authorisation |
 
-## Status
+## Status (2026-11-27)
 
-See the handover at the end of `README.md` for what has actually been executed.
+| Milestone | Status |
+|---|---|
+| A. Data acquisition and curation | Done. 12 records cached and hashed; duplicate specimen found and replaced |
+| B. Extraction, alignment, comparison | Done. 104/104 translations match GenBank; all round-trip tests pass |
+| C. Phylogeny and report | Done. ML, NJ, per-gene and dugong trees; `reports/REPORT.md`; determinism verified |
+| D. Atlas, QA, deployment | Built, tested and browser-checked locally. **Not deployed**: needs the owner to push and choose a host |
+
+Details of what was executed: `reports/TEST_REPORT.md`. Owner decisions pending: DECISIONS D1 and D2.
