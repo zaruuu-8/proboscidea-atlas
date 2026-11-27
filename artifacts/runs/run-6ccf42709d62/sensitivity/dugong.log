@@ -1,0 +1,246 @@
+IQ-TREE multicore version 2.4.0 for MacOS ARM 64-bit built Mar  8 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    [redacted]
+Command: iqtree2 -s concatenated.codon.fasta -p partitions.nex --prefix dugong -m MFP -B 1000 --alrt 1000 -o NC_003314.1 --seed 20261127 -T 1 --redo --quiet
+Seed:    20261127 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Nov 27 01:32:31 2026
+Kernel:  SSE2 - 1 threads (10 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 10 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading partition model file partitions.nex ...
+Reading alignment file concatenated.codon.fasta ... Fasta format detected
+Reading fasta file: done in 0.00052309 secs using 91.57% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 7 sequences with 11403 columns, 151 distinct patterns
+976 parsimony-informative, 2427 singleton sites, 8000 constant sites
+             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.86102e-06 secs using 104.9% CPU
+   1  NC_007596.2    0.55%    passed     44.88%
+   2  DQ316067.1     0.55%    passed     52.50%
+   3  NC_005129.2    0.45%    passed     31.66%
+   4  EF588275.2     0.46%    passed     33.02%
+   5  NC_000934.1    0.29%    passed     33.70%
+   6  DQ316069.1     0.42%    passed     28.73%
+   7  NC_003314.1    0.34%    failed      0.00%
+****  TOTAL          0.44%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: No CharPartition defined, use all CharSets
+
+Loading 13 partitions...
+Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
+1		7	954	82	696	MFP	MT_ND1
+2		7	1041	91	709	MFP	MT_ND2
+3		7	1545	101	1178	MFP	MT_CO1
+4		7	684	55	485	MFP	MT_CO2
+5		7	207	15	117	MFP	MT_ATP8
+6		7	684	50	461	MFP	MT_ATP6
+7		7	783	60	579	MFP	MT_CO3
+8		7	351	35	235	MFP	MT_ND3
+9		7	294	19	202	MFP	MT_ND4L
+10		7	1377	148	931	MFP	MT_ND4
+11		7	1818	165	1216	MFP	MT_ND5
+12		7	528	46	366	MFP	MT_ND6
+13		7	1137	109	825	MFP	MT_CYB
+Degree of missing data: 0.000
+Info: multi-threading strategy over partitions
+
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.000 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Initial log-likelihood: -30420.019
+Current log-likelihood at step 1: -29012.606
+Current log-likelihood at step 2: -28952.216
+Current log-likelihood at step 3: -28930.647
+Current log-likelihood at step 4: -28916.363
+Current log-likelihood at step 5: -28909.438
+Current log-likelihood at step 6: -28903.769
+Current log-likelihood at step 7: -28899.813
+Parameters optimization took 6 rounds (0.083 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+Initial log-likelihood: -28899.813
+Current log-likelihood at step 1: -28897.144
+Current log-likelihood at step 2: -28895.124
+Current log-likelihood at step 3: -28893.485
+Current log-likelihood at step 4: -28892.211
+Current log-likelihood at step 5: -28891.363
+Partition-specific rates:  0.988 0.972 0.709 0.869 0.935 0.848 0.928 1.377 0.710 1.324 1.062 0.959 1.150
+Parameters optimization took 4 rounds (0.046 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+Time for fast ML tree search: 0.131 seconds
+
+NOTE: ModelFinder requires 0 MB RAM!
+Selecting individual models for 13 charsets using BIC...
++R3 reinitialized from +R2 with factor 0.500
++R3 reinitialized from +R2 with factor 0.250
++I+R3 reinitialized from +I+R2 with factor 0.500
++I+R3 reinitialized from +I+R2 with factor 0.250
++R3 reinitialized from +R2 with factor 0.500
++R3 reinitialized from +R2 with factor 0.250
++I+R3 reinitialized from +I+R2 with factor 0.500
++R3 reinitialized from +R2 with factor 0.500
++R3 reinitialized from +R2 with factor 0.250
++R3 reinitialized from +R2 with factor 0.500
++R3 reinitialized from +R2 with factor 0.250
++R3 reinitialized from +R2 with factor 0.500
++R3 reinitialized from +R2 with factor 0.250
++R3 reinitialized from +R2 with factor 0.125
++R3 reinitialized from +R2 with factor 0.062
+Full partition model BIC score: 58610.816 (LnL: -28889.705  df:89)
+Partition information was printed to dugong.best_scheme.nex
+Partition information in Raxml format was printed to dugong.best_scheme
+
+All model information printed to dugong.model.gz
+CPU time for ModelFinder: 0.956 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.960 seconds (0h:0m:0s)
+Generating 1000 samples for ultrafast bootstrap (seed: 20261127)...
+
+NOTE: 2 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -30377.658
+Current log-likelihood at step 1: -28966.534
+Current log-likelihood at step 2: -28864.577
+Current log-likelihood at step 3: -28854.678
+Current log-likelihood at step 4: -28852.891
+Current log-likelihood at step 5: -28852.549
+Current log-likelihood at step 6: -28852.463
+Partition-specific rates:  1.020 1.040 0.711 0.861 0.794 0.777 0.925 1.489 0.753 1.250 1.071 1.043 1.123
+Parameters optimization took 5 rounds (0.013 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 8.10623e-06 secs using 86.35% CPU
+Computing ML distances took 0.000016 sec (of wall-clock time) 0.000012 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.91414e-06 secs using 72.32% CPU
+Computing RapidNJ tree took 0.000021 sec (of wall-clock time) 0.000015 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -31282.323
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.052 second
+Computing log-likelihood of 46 initial trees ... 0.016 seconds
+Current best score: -28852.463
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -28852.463
+Current log-likelihood at step 1: -28852.429
+Parameters optimization took 0 rounds (0.001 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+BETTER TREE FOUND at iteration 1: -28852.429
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -28852.397
+Current log-likelihood at step 1: -28852.377
+Parameters optimization took 0 rounds (0.001 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+UPDATE BEST LOG-LIKELIHOOD: -28852.377
+Iteration 10 / LogL: -28852.737 / Time: 0h:0m:1s
+Iteration 20 / LogL: -28852.772 / Time: 0h:0m:1s
+Finish initializing candidate tree set (4)
+Current best tree score: -28852.377 / CPU time: 0.188
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -28852.364
+Current log-likelihood at step 1: -28852.353
+Parameters optimization took 0 rounds (0.001 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+UPDATE BEST LOG-LIKELIHOOD: -28852.353
+Iteration 30 / LogL: -28852.744 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 40 / LogL: -28852.727 / Time: 0h:0m:1s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -28852.353
+Iteration 50 / LogL: -28857.305 / Time: 0h:0m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -28864.756
+Iteration 60 / LogL: -28852.707 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 70 / LogL: -28852.852 / Time: 0h:0m:1s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -28852.344
+Estimate model parameters (epsilon = 0.100)
+Initial log-likelihood: -28852.306
+Current log-likelihood at step 1: -28852.304
+Parameters optimization took 0 rounds (0.001 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+UPDATE BEST LOG-LIKELIHOOD: -28852.304
+Iteration 80 / LogL: -28855.469 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 90 / LogL: -28852.850 / Time: 0h:0m:1s (0h:0m:0s left)
+Iteration 100 / LogL: -28852.853 / Time: 0h:0m:1s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -28864.756
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:1s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+Initial log-likelihood: -28852.304
+Current log-likelihood at step 1: -28852.304
+Partition-specific rates:  1.021 1.038 0.714 0.861 0.798 0.775 0.925 1.494 0.754 1.251 1.067 1.048 1.122
+Parameters optimization took 0 rounds (0.001 sec)
+
+
+WARNING: Estimated model parameters are at boundary that can cause numerical instability!
+
+Partition information was printed to dugong.best_model.nex
+BEST SCORE FOUND : -28852.304
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.076 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file dugong.splits.nex
+Total tree length: 3.519
+
+Total number of iterations: 102
+CPU time used for tree search: 0.612 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.617 sec (0h:0m:0s)
+Total CPU time used: 1.695 sec (0h:0m:1s)
+Total wall-clock time used: 1.704 sec (0h:0m:1s)
+
+Computing bootstrap consensus tree...
+Reading input file dugong.splits.nex...
+7 taxa and 19 splits.
+Consensus tree written to dugong.contree
+Reading input trees file dugong.contree
+Log-likelihood of consensus tree: -28852.306
+
+Analysis results written to: 
+  IQ-TREE report:                dugong.iqtree
+  Maximum-likelihood tree:       dugong.treefile
+  Likelihood distances:          dugong.mldist
+  Best partitioning scheme:      dugong.best_scheme.nex
+           in RAxML format:      dugong.best_scheme
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          dugong.splits.nex
+  Consensus tree:                dugong.contree
+  Screen log file:               dugong.log
+
+Date and Time: Fri Nov 27 01:32:33 2026

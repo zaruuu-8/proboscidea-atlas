@@ -1,0 +1,201 @@
+IQ-TREE 2.4.0 built Mar  8 2025
+
+Partition file name: partitions.nex
+Input file name: concatenated.codon.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261127
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 7 taxa with 13 partitions and 11403 total sites (0% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	7	954	48	82	696	696	MT_ND1
+   2	DNA	7	1041	52	91	709	709	MT_ND2
+   3	DNA	7	1545	61	101	1178	1178	MT_CO1
+   4	DNA	7	684	46	55	485	485	MT_CO2
+   5	DNA	7	207	37	15	117	117	MT_ATP8
+   6	DNA	7	684	58	50	461	461	MT_ATP6
+   7	DNA	7	783	47	60	579	579	MT_CO3
+   8	DNA	7	351	40	35	235	235	MT_ND3
+   9	DNA	7	294	31	19	202	202	MT_ND4L
+  10	DNA	7	1377	72	148	931	931	MT_ND4
+  11	DNA	7	1818	70	165	1216	1216	MT_ND5
+  12	DNA	7	528	42	46	366	366	MT_ND6
+  13	DNA	7	1137	61	109	825	825	MT_CYB
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+I:MT_ND1,HKY+F+I:MT_ND2,TPM2u+F+I:MT_CO1,HKY+F+I:MT_CO2,HKY+F+I:MT_ATP8,HKY+F+I:MT_ATP6,HKY+F+I:MT_CO3,HKY+F+G4:MT_ND3,HKY+F+G4:MT_ND4L,HKY+F+I:MT_ND4,HKY+F+I:MT_ND5,HKY+F+I:MT_ND6,HKY+F+I:MT_CYB
+
+List of best-fit models per partition:
+
+  ID  Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+   1  HKY+F+I           -2360.412    4732.824 +        0    4732.913 + 1.49e-313    4761.988 + 5.09e-322
+   2  HKY+F+I           -2675.649    5363.297 +        0    5363.378 + 1.49e-313    5392.985 + 5.09e-322
+   3  TPM2u+F+I         -3661.202    7336.405 +        0    7336.477 + 1.49e-313    7373.804 + 5.09e-322
+   4  HKY+F+I           -1701.033    3414.067 +        0    3414.191 + 1.49e-313    3441.235 + 5.09e-322
+   5  HKY+F+I            -574.204    1160.408 +        0    1160.828 + 1.49e-313    1180.405 + 5.09e-322
+   6  HKY+F+I           -1772.059    3556.118 +        0    3556.242 + 1.49e-313    3583.286 + 5.09e-322
+   7  HKY+F+I           -1928.974    3869.948 +        0    3870.056 + 1.49e-313    3897.926 + 5.09e-322
+   8  HKY+F+G4           -928.520    1869.039 +        0    1869.283 + 1.49e-313    1892.204 + 5.09e-322
+   9  HKY+F+G4           -736.412    1484.824 +        0    1485.117 + 1.49e-313    1506.925 + 5.09e-322
+  10  HKY+F+I           -3639.684    7291.369 +        0    7291.430 + 1.49e-313    7322.735 + 5.09e-322
+  11  HKY+F+I           -4760.459    9532.918 +        0    9532.964 + 1.49e-313    9565.951 + 5.09e-322
+  12  HKY+F+I           -1279.007    2570.014 +        0    2570.175 + 1.49e-313    2595.629 + 5.09e-322
+  13  HKY+F+I           -2872.090    5756.181 +        0    5756.255 + 1.49e-313    5786.398 + 5.09e-322
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  HKY+F+I        1.0205  HKY{55.7}+F{0.306828,0.282194,0.120545,0.290432}+I{0.604203}
+   2  HKY+F+I        1.0378  HKY{35.2511}+F{0.365583,0.27899,0.0896116,0.265816}+I{0.531428}
+   3  TPM2u+F+I      0.7141  TPM2u{2.3972,100}+F{0.270978,0.232584,0.167361,0.329078}+I{0.640397}
+   4  HKY+F+I        0.8609  HKY{74.7566}+F{0.322648,0.236329,0.140792,0.30023}+I{0.52846}
+   5  HKY+F+I        0.7977  HKY{14.4179}+F{0.320374,0.227502,0.12743,0.324694}+I{0.288304}
+   6  HKY+F+I        0.7746  HKY{26.5982}+F{0.301241,0.277706,0.120454,0.300599}+I{0.490933}
+   7  HKY+F+I        0.9252  HKY{57.5014}+F{0.272213,0.26528,0.148513,0.313994}+I{0.619534}
+   8  HKY+F+G4       1.4936  HKY{46.3718}+F{0.319703,0.257332,0.109046,0.31392}+G4{0.148268}
+   9  HKY+F+G4       0.7536  HKY{27.8409}+F{0.284257,0.269679,0.117104,0.32896}+G4{0.190196}
+  10  HKY+F+I        1.2512  HKY{52.6616}+F{0.314613,0.286219,0.107124,0.292044}+I{0.527657}
+  11  HKY+F+I        1.0671  HKY{42.9702}+F{0.331518,0.281645,0.107955,0.278883}+I{0.504619}
+  12  HKY+F+I        1.0482  HKY{66.3505}+F{0.186395,0.0794558,0.308571,0.425578}+I{0.461107}
+  13  HKY+F+I        1.1217  HKY{53.2903}+F{0.30374,0.296814,0.123032,0.276414}+I{0.608891}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -28852.3039 (s.e. 167.5926)
+Unconstrained log-likelihood (without tree): -28332.8151
+Number of free parameters (#branches + #model parameters): 89
+Akaike information criterion (AIC) score: 57882.6078
+Corrected Akaike information criterion (AICc) score: 57884.0239
+Bayesian information criterion (BIC) score: 58536.0130
+
+Total tree length (sum of branch lengths): 3.5188
+Sum of internal branch lengths: 0.1054 (2.9950% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'NC_003314.1' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
+      +--NC_007596.2
+   +--| (100/100)
+   |  +--DQ316067.1
++--| (73.1/49)
+|  |  +**NC_005129.2
+|  +--| (100/83)
+|     +--EF588275.2
+|
+|  +--NC_000934.1
++--| (95.1/99)
+|  +--DQ316069.1
+|
++-----------------------------------------------------------NC_003314.1
+
+Tree in newick format:
+
+(((NC_007596.2:0.0015677751,DQ316067.1:0.0011794425)100/100:0.0324225069,(NC_005129.2:0.0000786377,EF588275.2:0.0003779706)100/83:0.0347753949)73.1/49:0.0079881335,(NC_000934.1:0.0006121096,DQ316069.1:0.0003884710)95.1/99:0.0302035791,NC_003314.1:3.4092458396);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -28852.305682
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
+      +--NC_007596.2
+   +--| (100)
+   |  +--DQ316067.1
++--| (49)
+|  |  +--NC_005129.2
+|  +--| (83)
+|     +--EF588275.2
+|
+|  +--NC_000934.1
++--| (99)
+|  +--DQ316069.1
+|
++-----------------------------------------------------------NC_003314.1
+
+
+Consensus tree in newick format: 
+
+(((NC_007596.2:0.0015680159,DQ316067.1:0.0011793760)100:0.0324220837,(NC_005129.2:0.0000779670,EF588275.2:0.0003785871)83:0.0347758269)49:0.0078179219,(NC_000934.1:0.0006120070,DQ316069.1:0.0003883939)99:0.0303709910,NC_003314.1:3.4093565320);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t dugong.treefile -p dugong.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s concatenated.codon.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s concatenated.codon.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Nov 27 01:32:33 2026
+Total CPU time used: 1.6946 seconds (0h:0m:1s)
+Total wall-clock time used: 1.71111989 seconds (0h:0m:1s)
+

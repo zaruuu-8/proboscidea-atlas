@@ -1,0 +1,14 @@
+gene	aa_columns	nt_columns	aa_gap_columns	variable_nt_sites	variable_nt_sites_ingroup	variable_aa_columns	variable_aa_columns_ingroup	codon_cols_synonymous	codon_cols_nonsynonymous	codon_cols_uncertain	mammoth_fixed_distinct_nt	mammoth_fixed_distinct_aa	strand	ref_location
+MT-ND1	318	954	0	167	84	21	12	131	21	1	28	4	+	2741..3695
+MT-ND2	347	1041	0	179	93	42	16	113	42	0	26	3	+	3906..4947
+MT-CO1	515	1545	0	216	102	14	7	196	14	0	29	1	+	5331..6878
+MT-CO2	228	684	1	109	56	15	4	84	15	0	16	0	+	7021..7704
+MT-ATP8	67	201	1	55	16	21	1	21	21	0	9	1	+	7774..7974
+MT-ATP6	222	666	0	131	51	39	20	77	39	0	11	5	+	7935..8603
+MT-CO3	261	783	0	122	64	20	9	93	20	0	19	4	+	8603..9386
+MT-ND3	117	351	2	64	37	13	5	45	12	0	9	0	+	9457..9802
+MT-ND4L	98	294	0	54	19	10	3	39	10	0	8	1	+	9874..10170
+MT-ND4	459	1377	4	259	149	44	22	180	44	2	46	7	+	10164..11531
+MT-ND5	606	1818	3	343	170	79	34	233	78	0	60	11	+	11740..13551
+MT-ND6	175	525	0	98	47	29	15	56	30	0	14	4	-	complement(13545..14072)
+MT-CYB	378	1134	0	210	112	37	16	153	37	0	27	7	+	14151..15286

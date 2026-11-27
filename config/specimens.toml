@@ -1,0 +1,118 @@
+# Curated specimen manifest — the single source of truth for which records enter the analysis.
+# Every accession here was checked against the live NCBI record on 2026-11-27 (see SOURCES.md).
+# `version` is pinned: the pipeline refuses to run if the fetched record has a different version.
+# `specimen_id` groups records that are the same biological individual; only one record per
+# specimen_id may be `role = "analysis"`. Duplicates are kept as `role = "excluded_duplicate"`
+# so the provenance of the decision is visible in records.tsv and the UI.
+
+schema_version = 1
+reference = "NC_007596.2"          # coordinate reference for the genome map and variant table
+primary_outgroup = "EF632344.1"
+genetic_code = 2                   # NCBI translation table 2, vertebrate mitochondrial
+
+[[record]]
+accession = "NC_007596.2"
+species = "Mammuthus primigenius"
+common_name = "Woolly mammoth"
+group = "mammoth"
+role = "analysis"
+specimen_id = "mammoth-krause2006"
+derived_from = "DQ188829.2"
+synonyms = ["DQ188829"]
+reference_doi = "10.1038/nature04432"
+pubmed = "16362058"
+note = "RefSeq derived from DQ188829 (Krause et al. 2006, Nature). Sequence verified identical to DQ188829."
+
+[[record]]
+accession = "DQ316067.1"
+species = "Mammuthus primigenius"
+common_name = "Woolly mammoth"
+group = "mammoth"
+role = "analysis"
+specimen_id = "mammoth-rogaev2006"
+reference_doi = "10.1371/journal.pbio.0040073"
+pubmed = "16448217"
+note = "Independent mammoth specimen (Rogaev et al. 2006, PLoS Biol)."
+
+[[record]]
+accession = "NC_005129.2"
+species = "Elephas maximus"
+common_name = "Asian elephant"
+group = "asian"
+role = "analysis"
+specimen_id = "asian-rogaev2006"
+derived_from = "DQ316068.1"
+synonyms = ["DQ316068"]
+reference_doi = "10.1371/journal.pbio.0040073"
+pubmed = "16448217"
+note = "RefSeq version 2 is derived from DQ316068; the two sequences are byte-identical (same specimen)."
+
+[[record]]
+accession = "DQ316068.1"
+species = "Elephas maximus"
+common_name = "Asian elephant"
+group = "asian"
+role = "excluded_duplicate"
+specimen_id = "asian-rogaev2006"
+reference_doi = "10.1371/journal.pbio.0040073"
+pubmed = "16448217"
+note = "Same specimen and identical sequence as NC_005129.2. Excluded so one individual is not counted twice."
+
+[[record]]
+accession = "EF588275.2"
+species = "Elephas maximus"
+common_name = "Asian elephant"
+group = "asian"
+role = "analysis"
+specimen_id = "asian-maikaew2007"
+reference_doi = ""
+reference_text = "Maikaew U. et al. The Study of Nucleotide Arrangement of Mitochondrial DNA in Thai Elephants. Unpublished GenBank submission (2007)"
+note = "Independent Thai Asian elephant (Maikaew et al., unpublished GenBank submission 2007). Added to restore a second independent Asian elephant after the duplicate was found."
+
+[[record]]
+accession = "NC_000934.1"
+species = "Loxodonta africana"
+common_name = "African savanna elephant"
+group = "african"
+role = "analysis"
+specimen_id = "african-hauf2000"
+derived_from = "AJ224821.1"
+synonyms = ["AJ224821"]
+reference_doi = ""
+reference_text = "Hauf J. et al. (2000) The complete mitochondrial genome sequence of the African elephant. Zoology 102:184-195"
+note = "RefSeq derived from AJ224821 (Hauf et al. 2000, Zoology). Sequence verified identical to AJ224821."
+
+[[record]]
+accession = "DQ316069.1"
+species = "Loxodonta africana"
+common_name = "African savanna elephant"
+group = "african"
+role = "analysis"
+specimen_id = "african-rogaev2006"
+reference_doi = "10.1371/journal.pbio.0040073"
+pubmed = "16448217"
+note = "Independent African elephant specimen (Rogaev et al. 2006)."
+
+[[record]]
+accession = "EF632344.1"
+species = "Mammut americanum"
+common_name = "American mastodon"
+group = "outgroup"
+role = "analysis"
+specimen_id = "mastodon-rohland2007"
+reference_doi = "10.1371/journal.pbio.0050207"
+pubmed = "17676977"
+note = "Primary outgroup: mastodon mitogenome from the brief's reference paper (Rohland et al. 2007)."
+
+[[record]]
+accession = "NC_003314.1"
+species = "Dugong dugon"
+common_name = "Dugong"
+group = "distant_outgroup"
+role = "sensitivity"
+specimen_id = "dugong-arnason2002"
+derived_from = "AJ421723.1"
+synonyms = ["AJ421723"]
+reference_doi = "10.1073/pnas.102164299"
+pubmed = "12034869"
+note = "Distant outgroup (Sirenia) used only in the outgroup-sensitivity tree."

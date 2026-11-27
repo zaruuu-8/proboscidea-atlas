@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# third-party binaries (re-installed by scripts/install_iqtree.sh)
+tools/
+# working directory of an in-progress run
+artifacts/runs/_current/
+# IQ-TREE checkpoints and transient files
+*.ckp.gz
+*.uniqueseq.phy
+*.model.gz
+*.splits.nex
+*.bionj
+*.mldist
+# frontend
+app/node_modules/
+app/dist/
+app/coverage/
+app/test-results/
+app/playwright-report/
+.DS_Store
+.env

@@ -1,0 +1,219 @@
+IQ-TREE multicore version 2.4.0 for MacOS ARM 64-bit built Mar  8 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    [redacted]
+Command: iqtree2 -s MT-ATP8.codon.fasta --prefix MT-ATP8 -m MFP -B 1000 --alrt 1000 -o EF632344.1 --seed 20261127 -T 1 --redo --quiet
+Seed:    20261127 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Nov 27 01:32:30 2026
+Kernel:  SSE2 - 1 threads (10 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 10 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file MT-ATP8.codon.fasta ... Fasta format detected
+Reading fasta file: done in 2.12193e-05 secs using 75.4% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 7 sequences with 201 columns, 26 distinct patterns
+14 parsimony-informative, 41 singleton sites, 146 constant sites
+             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.86102e-06 secs using 69.91% CPU
+   1  NC_007596.2    1.49%    passed     99.41%
+   2  DQ316067.1     1.49%    passed     97.60%
+   3  NC_005129.2    1.49%    passed     99.75%
+   4  EF588275.2     1.49%    passed     99.75%
+   5  NC_000934.1    1.49%    passed     99.85%
+   6  DQ316069.1     1.49%    passed     99.00%
+   7  EF632344.1     0.00%    passed     96.91%
+****  TOTAL          1.28%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: EF588275.2 is identical to NC_005129.2 but kept for subsequent analysis
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.000 seconds
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -478.318
+Optimal log-likelihood: -478.158
+Rate parameters:  A-C: 0.98877  A-G: 14.35860  A-T: 0.46828  C-G: 0.00010  C-T: 7.90636  G-T: 1.00000
+Warning! Some parameters hit the boundaries
+Base frequencies:  A: 0.316  C: 0.217  G: 0.138  T: 0.330
+Proportion of invariable sites: 0.338
+Gamma shape alpha: 998.437
+Parameters optimization took 1 rounds (0.000 sec)
+Time for fast ML tree search: 0.002 seconds
+
+NOTE: ModelFinder requires 0 MB RAM!
+ModelFinder will test up to 484 DNA models (sample size: 201 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         476.775      19  991.549      995.748      1054.312
+  2  GTR+F+I       476.725      20  993.450      998.116      1059.516
+  3  GTR+F+G4      476.694      20  993.388      998.055      1059.454
+  4  GTR+F+I+G4    477.816      21  997.632      1002.794     1067.002
+  5  GTR+F+R2      476.631      21  995.263      1000.425     1064.632
+  6  GTR+F+R3      476.610      23  999.221      1005.458     1075.197
+ 14  GTR+F+I+R2    477.601      22  999.201      1004.886     1071.874
+ 15  GTR+F+I+R3    477.064      24  1002.127     1008.945     1081.406
+ 23  SYM           492.373      16  1016.746     1019.703     1069.599
+ 24  SYM+I         492.356      17  1018.712     1022.056     1074.868
+ 25  SYM+G4        492.359      17  1018.719     1022.063     1074.875
+ 45  TVM+F         478.073      18  992.147      995.905      1051.606
+ 46  TVM+F+I       478.033      19  994.066      998.265      1056.829
+ 47  TVM+F+G4      478.012      19  994.024      998.223      1056.786
+ 67  TVMe          492.626      15  1015.251     1017.846     1064.801
+ 68  TVMe+I        492.613      16  1017.225     1020.182     1070.078
+ 69  TVMe+G4       492.619      16  1017.238     1020.194     1070.090
+ 89  TIM3+F        478.507      17  991.014      994.359      1047.171
+ 90  TIM3+F+I      478.508      18  993.015      996.773      1052.475
+ 91  TIM3+F+G4     478.508      18  993.016      996.774      1052.475
+111  TIM3e         494.232      14  1016.464     1018.722     1062.711
+112  TIM3e+I       494.108      15  1018.216     1020.811     1067.766
+113  TIM3e+G4      494.182      15  1018.365     1020.959     1067.914
+133  TIM2+F        478.292      17  990.584      993.928      1046.740
+134  TIM2+F+I      478.291      18  992.583      996.341      1052.042
+135  TIM2+F+G4     478.292      18  992.585      996.343      1052.044
+155  TIM2e         494.286      14  1016.572     1018.830     1062.818
+156  TIM2e+I       494.184      15  1018.369     1020.963     1067.918
+157  TIM2e+G4      494.250      15  1018.501     1021.095     1068.050
+177  TIM+F         476.829      17  987.658      991.003      1043.814
+178  TIM+F+I       476.829      18  989.658      993.417      1049.118
+179  TIM+F+G4      476.830      18  989.661      993.419      1049.120
+199  TIMe          492.898      14  1013.795     1016.054     1060.042
+200  TIMe+I        492.891      15  1015.781     1018.376     1065.331
+201  TIMe+G4       492.898      15  1015.795     1018.390     1065.345
+221  TPM3u+F       480.164      16  992.328      995.285      1045.181
+222  TPM3u+F+I     480.157      17  994.314      997.658      1050.470
+223  TPM3u+F+G4    480.164      17  994.328      997.672      1050.484
+243  TPM3          494.553      13  1015.105     1017.052     1058.048
+244  TPM3+I        494.385      14  1016.771     1019.029     1063.017
+245  TPM3+G4       494.437      14  1016.875     1019.133     1063.121
+265  TPM2u+F       479.960      16  991.921      994.877      1044.773
+266  TPM2u+F+I     479.964      17  993.928      997.273      1050.085
+267  TPM2u+F+G4    479.996      17  993.992      997.337      1050.148
+287  TPM2          494.610      13  1015.219     1017.166     1058.162
+288  TPM2+I        494.465      14  1016.930     1019.188     1063.176
+289  TPM2+G4       494.527      14  1017.054     1019.313     1063.301
+309  K3Pu+F        478.454      16  988.908      991.865      1041.761
+310  K3Pu+F+I      478.454      17  990.908      994.253      1047.065
+311  K3Pu+F+G4     478.455      17  990.910      994.254      1047.066
+331  K3P           493.212      13  1012.424     1014.371     1055.367
+332  K3P+I         493.199      14  1014.397     1016.655     1060.643
+333  K3P+G4        493.209      14  1014.419     1016.677     1060.665
+353  TN+F          478.514      16  989.027      991.984      1041.880
+354  TN+F+I        478.514      17  991.028      994.373      1047.185
+355  TN+F+G4       478.515      17  991.030      994.374      1047.186
+375  TNe           494.288      13  1014.576     1016.522     1057.519
+376  TNe+I         494.186      14  1016.372     1018.630     1062.618
+377  TNe+G4        494.252      14  1016.504     1018.762     1062.750
+397  HKY+F         480.174      15  990.349      992.943      1039.898
+398  HKY+F+I       480.173      16  992.345      995.302      1045.198
+399  HKY+F+G4      480.182      16  992.364      995.320      1045.217
+419  K2P           494.611      12  1013.221     1014.881     1052.861
+420  K2P+I         494.460      13  1014.920     1016.866     1057.862
+421  K2P+G4        494.537      13  1015.074     1017.020     1058.017
+441  F81+F         513.555      14  1055.110     1057.368     1101.356
+442  F81+F+I       513.555      15  1057.110     1059.705     1106.660
+443  F81+F+G4      513.556      15  1057.111     1059.706     1106.661
+463  JC            525.787      11  1073.574     1074.971     1109.910
+464  JC+I          525.787      12  1075.574     1077.234     1115.214
+465  JC+G4         525.787      12  1075.574     1077.234     1115.214
+Akaike Information Criterion:           TIM+F
+Corrected Akaike Information Criterion: TIM+F
+Bayesian Information Criterion:         HKY+F
+Best-fit model: HKY+F chosen according to BIC
+
+All model information printed to MT-ATP8.model.gz
+CPU time for ModelFinder: 0.026 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.027 seconds (0h:0m:0s)
+Generating 1000 samples for ultrafast bootstrap (seed: 20261127)...
+
+NOTE: 0 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -513.561
+2. Current log-likelihood: -482.377
+3. Current log-likelihood: -480.230
+Optimal log-likelihood: -480.174
+Rate parameters:  A-C: 1.00000  A-G: 12.92644  A-T: 1.00000  C-G: 1.00000  C-T: 12.92644  G-T: 1.00000
+Base frequencies:  A: 0.316  C: 0.217  G: 0.138  T: 0.330
+Parameters optimization took 3 rounds (0.000 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 2.88486e-05 secs using 97.06% CPU
+Computing ML distances took 0.000039 sec (of wall-clock time) 0.000033 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.19888e-06 secs using 64.53% CPU
+Computing RapidNJ tree took 0.000020 sec (of wall-clock time) 0.000014 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -480.175
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.004 second
+Computing log-likelihood of 39 initial trees ... 0.001 seconds
+Current best score: -480.174
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -480.174
+Iteration 10 / LogL: -480.176 / Time: 0h:0m:0s
+Iteration 20 / LogL: -480.179 / Time: 0h:0m:0s
+Finish initializing candidate tree set (1)
+Current best tree score: -480.174 / CPU time: 0.012
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -480.176 / Time: 0h:0m:0s (0h:0m:0s left)
+Iteration 40 / LogL: -480.193 / Time: 0h:0m:0s (0h:0m:0s left)
+Iteration 50 / LogL: -480.207 / Time: 0h:0m:0s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -523.658
+Iteration 60 / LogL: -480.174 / Time: 0h:0m:0s (0h:0m:0s left)
+Iteration 70 / LogL: -480.174 / Time: 0h:0m:0s (0h:0m:0s left)
+Iteration 80 / LogL: -480.176 / Time: 0h:0m:0s (0h:0m:0s left)
+Iteration 90 / LogL: -480.174 / Time: 0h:0m:0s (0h:0m:0s left)
+Iteration 100 / LogL: -480.174 / Time: 0h:0m:0s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -517.380
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:0s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -480.174
+Optimal log-likelihood: -480.174
+Rate parameters:  A-C: 1.00000  A-G: 12.92633  A-T: 1.00000  C-G: 1.00000  C-T: 12.92633  G-T: 1.00000
+Base frequencies:  A: 0.316  C: 0.217  G: 0.138  T: 0.330
+Parameters optimization took 1 rounds (0.000 sec)
+BEST SCORE FOUND : -480.174
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.005 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file MT-ATP8.splits.nex
+Total tree length: 0.366
+
+Total number of iterations: 102
+CPU time used for tree search: 0.091 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.092 sec (0h:0m:0s)
+Total CPU time used: 0.130 sec (0h:0m:0s)
+Total wall-clock time used: 0.132 sec (0h:0m:0s)
+
+Computing bootstrap consensus tree...
+Reading input file MT-ATP8.splits.nex...
+7 taxa and 28 splits.
+Consensus tree written to MT-ATP8.contree
+Reading input trees file MT-ATP8.contree
+Log-likelihood of consensus tree: -480.175
+
+Analysis results written to: 
+  IQ-TREE report:                MT-ATP8.iqtree
+  Maximum-likelihood tree:       MT-ATP8.treefile
+  Likelihood distances:          MT-ATP8.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          MT-ATP8.splits.nex
+  Consensus tree:                MT-ATP8.contree
+  Screen log file:               MT-ATP8.log
+
+Date and Time: Fri Nov 27 01:32:30 2026

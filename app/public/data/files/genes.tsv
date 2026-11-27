@@ -1,0 +1,105 @@
+gene	accession	raw_gene	product	location	strand	codon_start	transl_table	cds_nt	sense_nt	protein_aa	start_codon	stop_status	ambiguous_codons	genbank_translation_check	issues	notes	protein_id	included_in_analysis
+MT-ND1	NC_007596.2	ND1	NADH dehydrogenase subunit 1	2741..3695	+	1	2	955	954	318	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_398754.1	True
+MT-ND1	DQ316067.1	ND1	NADH dehydrogenase subunit 1	2741..3697	+	1	2	957	954	318	ATG	complete:TAG	0	match			ABC17878.1	True
+MT-ND1	NC_005129.2	ND1	NADH dehydrogenase subunit 1	2740..3696	+	1	2	957	954	318	ATG	complete:TAG	0	match			YP_626367.1	True
+MT-ND1	EF588275.2	ND1	NADH dehydrogenase subunit 1	2739..3693	+	1	2	955	954	318	ATG	incomplete:T	1	match	1 codon(s) contain ambiguous bases	TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ57311.1	True
+MT-ND1	NC_000934.1	ND1	NADH dehydrogenase subunit 1	2741..3697	+	1	2	957	954	318	ATG	complete:TAG	0	match			NP_009279.1	True
+MT-ND1	DQ316069.1	ND1	NADH dehydrogenase subunit 1	2741..3697	+	1	2	957	954	318	ATG	complete:TAG	0	match			ABC17904.1	True
+MT-ND1	EF632344.1	ND1	NADH dehydrogenase subunit 1	2743..3697	+	1	2	955	954	318	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ86179.1	True
+MT-ND1	NC_003314.1	ND1	NADH dehydrogenase subunit 1	2735..3691	+	1	2	957	954	318	GTG	complete:TAA	0	match			NP_536758.1	True
+MT-ND2	NC_007596.2	ND2	NADH dehydrogenase subunit 2	3906..4947	+	1	2	1042	1041	347	ATA	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_398755.2	True
+MT-ND2	DQ316067.1	ND2	NADH dehydrogenase subunit 2	3906..4949	+	1	2	1044	1041	347	ATA	complete:TAG	0	match			ABC17879.1	True
+MT-ND2	NC_005129.2	ND2	NADH dehydrogenase subunit 2	3905..4948	+	1	2	1044	1041	347	ATA	complete:TAG	0	match			YP_626368.1	True
+MT-ND2	EF588275.2	ND2	NADH dehydrogenase subunit 2	3904..4947	+	1	2	1044	1041	347	ATA	complete:TAG	0	match			ABQ57312.1	True
+MT-ND2	NC_000934.1	ND2	NADH dehydrogenase subunit 2	3906..4949	+	1	2	1044	1041	347	ATA	complete:TAG	0	match			NP_009280.1	True
+MT-ND2	DQ316069.1	ND2	NADH dehydrogenase subunit 2	3906..4949	+	1	2	1044	1041	347	ATA	complete:TAG	0	match			ABC17905.1	True
+MT-ND2	EF632344.1	ND2	NADH dehydrogenase subunit 2	3908..4949	+	1	2	1042	1041	347	ATA	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ86180.1	True
+MT-ND2	NC_003314.1	ND2	NADH dehydrogenase subunit 2	3903..4946	+	1	2	1044	1041	347	ATT	complete:TAG	0	match			NP_536759.1	True
+MT-CO1	NC_007596.2	COX1	cytochrome c oxidase subunit I	5331..6878	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			YP_398756.1	True
+MT-CO1	DQ316067.1	COX1	cytochrome c oxidase subunit I	5331..6878	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			ABC17880.1	True
+MT-CO1	NC_005129.2	COX1	cytochrome c oxidase subunit I	5329..6876	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			YP_626369.1	True
+MT-CO1	EF588275.2	COX1	cytochrome c oxidase subunit I	5329..6876	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			ABQ57313.1	True
+MT-CO1	NC_000934.1	COX1	cytochrome c oxidase subunit I	5329..6876	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			NP_009281.1	True
+MT-CO1	DQ316069.1	COX1	cytochrome c oxidase subunit I	5329..6876	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			ABC17906.1	True
+MT-CO1	EF632344.1	COX1	cytochrome c oxidase subunit I	5332..6879	+	1	2	1548	1545	515	ATG	complete:AGA	0	match			ABQ86181.1	True
+MT-CO1	NC_003314.1	COX1	cytochrome c oxidase subunit I	5327..6868	+	1	2	1542	1539	513	ATG	complete:TAG	0	match			NP_536760.1	True
+MT-CO2	NC_007596.2	COX2	cytochrome c oxidase subunit II	7021..7704	+	1	2	684	681	227	ATG	complete:TAA	0	match			YP_398757.1	True
+MT-CO2	DQ316067.1	COX2	cytochrome c oxidase subunit II	7021..7704	+	1	2	684	681	227	ATG	complete:TAA	0	match			ABC17881.1	True
+MT-CO2	NC_005129.2	COX2	cytochrome c oxidase subunit II	7019..7702	+	1	2	684	681	227	ATG	complete:TAA	0	match			YP_626370.1	True
+MT-CO2	EF588275.2	COX2	cytochrome c oxidase subunit II	7019..7702	+	1	2	684	681	227	ATG	complete:TAA	0	match			ABQ57314.1	True
+MT-CO2	NC_000934.1	COX2	cytochrome c oxidase subunit II	7019..7703	+	1	2	685	684	228	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	NP_009282.1	True
+MT-CO2	DQ316069.1	COX2	cytochrome c oxidase subunit II	7019..7703	+	1	2	685	684	228	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABC17907.1	True
+MT-CO2	EF632344.1	COX2	cytochrome c oxidase subunit II	7022..7705	+	1	2	684	681	227	ATG	complete:TAA	0	match			ABQ86182.1	True
+MT-CO2	NC_003314.1	COX2	cytochrome c oxidase subunit II	7016..7699	+	1	2	684	681	227	ATG	complete:TAA	0	match			NP_536761.1	True
+MT-ATP8	NC_007596.2	ATP8	ATP synthase F0 subunit 8	7774..7974	+	1	2	201	198	66	ATG	complete:TAG	0	match			YP_398758.1	True
+MT-ATP8	DQ316067.1	ATP8	ATP synthase F0 subunit 8	7774..7974	+	1	2	201	198	66	ATG	complete:TAG	0	match			ABC17882.1	True
+MT-ATP8	NC_005129.2	ATP8	ATP synthase F0 subunit 8	7772..7972	+	1	2	201	198	66	ATG	complete:TAG	0	match			YP_626371.1	True
+MT-ATP8	EF588275.2	ATP8	ATP synthase F0 subunit 8	7772..7972	+	1	2	201	198	66	ATG	complete:TAG	0	match			ABQ57315.1	True
+MT-ATP8	NC_000934.1	ATP8	ATP synthase F0 subunit 8	7772..7972	+	1	2	201	198	66	ATG	complete:TAG	0	match			NP_009283.1	True
+MT-ATP8	DQ316069.1	ATP8	ATP synthase F0 subunit 8	7772..7972	+	1	2	201	198	66	ATG	complete:TAG	0	match			ABC17908.1	True
+MT-ATP8	EF632344.1	ATP8	ATP synthase F0 subunit 8	7775..7978	+	1	2	204	201	67	ATG	complete:TAG	0	match			ABQ86183.1	True
+MT-ATP8	NC_003314.1	ATP8	ATP synthase F0 subunit 8	7769..7972	+	1	2	204	201	67	ATG	complete:TAA	0	match			NP_536762.1	True
+MT-ATP6	NC_007596.2	ATP6	ATP synthase F0 subunit 6	7935..8603	+	1	2	669	666	222	GTG	complete:TAA	0	match			YP_398759.1	True
+MT-ATP6	DQ316067.1	ATP6	ATP synthase F0 subunit 6	7935..8603	+	1	2	669	666	222	GTG	complete:TAA	0	match			ABC17883.1	True
+MT-ATP6	NC_005129.2	ATP6	ATP synthase F0 subunit 6	7933..8601	+	1	2	669	666	222	GTG	complete:TAA	0	match			YP_626372.1	True
+MT-ATP6	EF588275.2	ATP6	ATP synthase F0 subunit 6	7933..8601	+	1	2	669	666	222	GTG	complete:TAA	0	match			ABQ57316.1	True
+MT-ATP6	NC_000934.1	ATP6	ATP synthase F0 subunit 6	7933..8601	+	1	2	669	666	222	GTG	complete:TAA	0	match			NP_009284.2	True
+MT-ATP6	DQ316069.1	ATP6	ATP synthase F0 subunit 6	7933..8601	+	1	2	669	666	222	GTG	complete:TAA	0	match			ABC17909.1	True
+MT-ATP6	EF632344.1	ATP6	ATP synthase F0 subunit 6	7939..8607	+	1	2	669	666	222	GTG	complete:TAA	0	match			ABQ86184.1	True
+MT-ATP6	NC_003314.1	ATP6	ATP synthase F0 subunit 6	7930..8610	+	1	2	681	678	226	ATG	complete:TAA	0	match			NP_536763.1	True
+MT-CO3	NC_007596.2	COX3	cytochrome c oxidase subunit III	8603..9386	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_398760.2	True
+MT-CO3	DQ316067.1	COX3	cytochrome c oxidase subunit III	8603..9386	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABC17884.1	True
+MT-CO3	NC_005129.2	COX3	cytochrome c oxidase subunit III	8601..9384	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_626373.1	True
+MT-CO3	EF588275.2	COX3	cytochrome c oxidase subunit III	8601..9384	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ57317.1	True
+MT-CO3	NC_000934.1	COX3	cytochrome c oxidase subunit III	8601..9384	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	NP_009285.2	True
+MT-CO3	DQ316069.1	COX3	cytochrome c oxidase subunit III	8601..9384	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABC17910.1	True
+MT-CO3	EF632344.1	COX3	cytochrome c oxidase subunit III	8607..9390	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ86185.1	True
+MT-CO3	NC_003314.1	COX3	cytochrome c oxidase subunit III	8610..9393	+	1	2	784	783	261	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	NP_536764.1	True
+MT-ND3	NC_007596.2	ND3	NADH dehydrogenase subunit 3	9457..9802	+	1	2	346	345	115	ATC	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_398761.3	True
+MT-ND3	DQ316067.1	ND3	NADH dehydrogenase subunit 3	9457..9802	+	1	2	346	345	115	ATC	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABC17885.1	True
+MT-ND3	NC_005129.2	ND3	NADH dehydrogenase subunit 3	9455..9800	+	1	2	346	345	115	ATC	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_626374.1	True
+MT-ND3	EF588275.2	ND3	NADH dehydrogenase subunit 3	9455..9800	+	1	2	346	345	115	ATC	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ57318.1	True
+MT-ND3	NC_000934.1	ND3	NADH dehydrogenase subunit 3	9452..9803	+	1	2	352	351	117	ATA	transl_except:G	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA; terminal stop declared by /transl_except (transl_except:G)	NP_009286.1	True
+MT-ND3	DQ316069.1	ND3	NADH dehydrogenase subunit 3	9455..9800	+	1	2	346	345	115	ATC	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABC17911.1	True
+MT-ND3	EF632344.1	ND3	NADH dehydrogenase subunit 3	9460..9805	+	1	2	346	345	115	ATT	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ86186.1	True
+MT-ND3	NC_003314.1	ND3	NADH dehydrogenase subunit 3	9463..9808	+	1	2	346	345	115	ATT	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	NP_536765.1	True
+MT-ND4L	NC_007596.2	ND4L	NADH dehydrogenase subunit 4L	9874..10170	+	1	2	297	294	98	ATG	complete:TAA	0	match			YP_398762.1	True
+MT-ND4L	DQ316067.1	ND4L	NADH dehydrogenase subunit 4L	9874..10170	+	1	2	297	294	98	ATG	complete:TAA	0	match			ABC17886.1	True
+MT-ND4L	NC_005129.2	ND4L	NADH dehydrogenase subunit 4L	9871..10167	+	1	2	297	294	98	ATG	complete:TAA	0	match			YP_626375.1	True
+MT-ND4L	EF588275.2	ND4L	NADH dehydrogenase subunit 4L	9871..10167	+	1	2	297	294	98	ATG	complete:TAA	0	match			ABQ57319.1	True
+MT-ND4L	NC_000934.1	ND4L	NADH dehydrogenase subunit 4L	9870..10166	+	1	2	297	294	98	ATG	complete:TAA	0	match			NP_009287.1	True
+MT-ND4L	DQ316069.1	ND4L	NADH dehydrogenase subunit 4L	9870..10166	+	1	2	297	294	98	ATG	complete:TAA	0	match			ABC17912.1	True
+MT-ND4L	EF632344.1	ND4L	NADH dehydrogenase subunit 4L	9876..10172	+	1	2	297	294	98	ATG	complete:TAA	0	match			ABQ86187.1	True
+MT-ND4L	NC_003314.1	ND4L	NADH dehydrogenase subunit 4L	9879..10175	+	1	2	297	294	98	ATG	complete:TAA	0	match			NP_536766.1	True
+MT-ND4	NC_007596.2	ND4	NADH dehydrogenase subunit 4	10164..11531	+	1	2	1368	1365	455	GTG	complete:AGA	0	match			YP_398763.1	True
+MT-ND4	DQ316067.1	ND4	NADH dehydrogenase subunit 4	10164..11531	+	1	2	1368	1365	455	GTG	complete:AGA	0	match			ABC17887.1	True
+MT-ND4	NC_005129.2	ND4	NADH dehydrogenase subunit 4	10161..11538	+	1	2	1378	1377	459	GTG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_626376.1	True
+MT-ND4	EF588275.2	ND4	NADH dehydrogenase subunit 4	10161..11538	+	1	2	1378	1377	459	GTG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ57320.1	True
+MT-ND4	NC_000934.1	ND4	NADH dehydrogenase subunit 4	10160..11537	+	1	2	1378	1377	459	GTG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	NP_009288.1	True
+MT-ND4	DQ316069.1	ND4	NADH dehydrogenase subunit 4	10160..11537	+	1	2	1378	1377	459	GTG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABC17913.1	True
+MT-ND4	EF632344.1	ND4	NADH dehydrogenase subunit 4	10166..11543	+	1	2	1378	1377	459	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ86188.1	True
+MT-ND4	NC_003314.1	ND4	NADH dehydrogenase subunit 4	10169..11546	+	1	2	1378	1377	459	ATG	incomplete:T	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	NP_536767.1	True
+MT-ND5	NC_007596.2	ND5	NADH dehydrogenase subunit 5	11740..13551	+	1	2	1812	1809	603	ATC	complete:TAA	0	match			YP_398764.2	True
+MT-ND5	DQ316067.1	ND5	NADH dehydrogenase subunit 5	11740..13551	+	1	2	1812	1809	603	ATC	complete:TAA	0	match			ABC17888.1	True
+MT-ND5	NC_005129.2	ND5	NADH dehydrogenase subunit 5	11737..13548	+	1	2	1812	1809	603	ATT	complete:TAA	0	match			YP_626377.1	True
+MT-ND5	EF588275.2	ND5	NADH dehydrogenase subunit 5	11736..13547	+	1	2	1812	1809	603	ATT	complete:TAA	0	match			ABQ57321.1	True
+MT-ND5	NC_000934.1	ND5	NADH dehydrogenase subunit 5	11727..13547	+	1	2	1821	1818	606	ATA	complete:TAA	0	match			NP_009289.1	True
+MT-ND5	DQ316069.1	ND5	NADH dehydrogenase subunit 5	11736..13547	+	1	2	1812	1809	603	ATC	complete:TAA	0	match			ABC17914.1	True
+MT-ND5	EF632344.1	ND5	NADH dehydrogenase subunit 5	11742..13553	+	1	2	1812	1809	603	ATT	complete:TAA	0	match			ABQ86189.1	True
+MT-ND5	NC_003314.1	ND5	NADH dehydrogenase subunit 5	11745..13556	+	1	2	1812	1809	603	ATT	complete:TAA	0	match			NP_536768.1	True
+MT-ND6	NC_007596.2	ND6	NADH dehydrogenase subunit 6	complement(13545..14072)	-	1	2	528	525	175	ATG	complete:AGG	0	match			YP_398765.1	True
+MT-ND6	DQ316067.1	ND6	NADH dehydrogenase subunit 6	complement(13545..14072)	-	1	2	528	525	175	ATG	complete:AGG	0	match			ABC17889.1	True
+MT-ND6	NC_005129.2	ND6	NADH dehydrogenase subunit 6	complement(13542..14069)	-	1	2	528	525	175	ATG	complete:AGG	0	match			YP_626378.1	True
+MT-ND6	EF588275.2	ND6	NADH dehydrogenase subunit 6	complement(13541..14068)	-	1	2	528	525	175	ATG	complete:AGG	0	match			ABQ57322.1	True
+MT-ND6	NC_000934.1	ND6	NADH dehydrogenase subunit 6	complement(13541..14068)	-	1	2	528	525	175	ATG	complete:AGG	0	match			NP_009290.1	True
+MT-ND6	DQ316069.1	ND6	NADH dehydrogenase subunit 6	complement(13541..14068)	-	1	2	528	525	175	ATG	complete:AGG	0	match			ABC17915.1	True
+MT-ND6	EF632344.1	ND6	NADH dehydrogenase subunit 6	complement(13547..14074)	-	1	2	528	525	175	GTG	complete:AGG	0	match			ABQ86190.1	True
+MT-ND6	NC_003314.1	ND6	NADH dehydrogenase subunit 6	complement(13553..14080)	-	1	2	528	525	175	ATG	complete:TAA	0	match			NP_536769.1	True
+MT-CYB	NC_007596.2	CYTB	cytochrome b	14151..15286	+	1	2	1136	1134	378	ATG	incomplete:TA	0	match		Cytb; TAA stop codon is completed by the addition of 3' A residues to the mRNA	YP_398766.1	True
+MT-CYB	DQ316067.1	CYTB	cytochrome b	14151..15287	+	1	2	1137	1134	378	ATG	complete:TAA	0	match			ABC17890.1	True
+MT-CYB	NC_005129.2	CYTB	cytochrome b	14148..15284	+	1	2	1137	1134	378	ATG	complete:TAA	0	match			YP_626379.1	True
+MT-CYB	EF588275.2	CYTB	cytochrome b	14147..15283	+	1	2	1137	1134	378	ATG	complete:TAA	0	match			ABQ57323.1	True
+MT-CYB	NC_000934.1	CYTB	cytochrome b	14147..15283	+	1	2	1137	1134	378	ATG	complete:TAA	0	match			NP_009291.1	True
+MT-CYB	DQ316069.1	CYTB	cytochrome b	14147..15283	+	1	2	1137	1134	378	ATG	complete:TAA	0	match			ABC17916.1	True
+MT-CYB	EF632344.1	CYTB	cytochrome b	14154..15289	+	1	2	1136	1134	378	ATG	incomplete:TA	0	match		TAA stop codon is completed by the addition of 3' A residues to the mRNA	ABQ86191.1	True
+MT-CYB	NC_003314.1	CYTB	cytochrome b	14155..15294	+	1	2	1140	1137	379	ATG	complete:AGG	0	match			NP_536770.1	True

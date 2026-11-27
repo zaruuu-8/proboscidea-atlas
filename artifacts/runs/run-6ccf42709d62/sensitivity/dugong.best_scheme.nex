@@ -1,0 +1,30 @@
+#nexus
+begin sets;
+  charset MT_ND1 = 1-954;
+  charset MT_ND2 = 955-1995;
+  charset MT_CO1 = 1996-3540;
+  charset MT_CO2 = 3541-4224;
+  charset MT_ATP8 = 4225-4431;
+  charset MT_ATP6 = 4432-5115;
+  charset MT_CO3 = 5116-5898;
+  charset MT_ND3 = 5899-6249;
+  charset MT_ND4L = 6250-6543;
+  charset MT_ND4 = 6544-7920;
+  charset MT_ND5 = 7921-9738;
+  charset MT_ND6 = 9739-10266;
+  charset MT_CYB = 10267-11403;
+  charpartition mymodels =
+    HKY+F+I: MT_ND1,
+    HKY+F+I: MT_ND2,
+    TPM2u+F+I: MT_CO1,
+    HKY+F+I: MT_CO2,
+    HKY+F+I: MT_ATP8,
+    HKY+F+I: MT_ATP6,
+    HKY+F+I: MT_CO3,
+    HKY+F+G4: MT_ND3,
+    HKY+F+G4: MT_ND4L,
+    HKY+F+I: MT_ND4,
+    HKY+F+I: MT_ND5,
+    HKY+F+I: MT_ND6,
+    HKY+F+I: MT_CYB;
+end;
