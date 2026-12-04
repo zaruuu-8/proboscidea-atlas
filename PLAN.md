@@ -57,4 +57,4 @@ command, a test or a browser inspection, not by assertion. Status is updated in 
 | C. Phylogeny and report | Done. ML, NJ, per-gene and dugong trees; `reports/REPORT.md`; determinism verified |
 | D. Atlas, QA, deployment | Built, tested and browser-checked locally. **Not deployed**: needs the owner to push and choose a host |
 
-Details of what was executed: `reports/TEST_REPORT.md`. Owner decisions pending: DECISIONS D1 and D2.
+Details of what was executed: `reports/TEST_REPORT.md`. Owner decisions D1 (specimens) and D2 (outgroups) accepted on 2026-12-04.

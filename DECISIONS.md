@@ -1,9 +1,9 @@
 # DECISIONS — assumptions, trade-offs and how to defend them
 
 Each entry: the decision, why, what it costs, and how to reverse it. "Reversible" decisions were
-taken as sensible defaults; "owner review" marks the ones the owner should consciously accept.
+taken as sensible defaults; D1 and D2 needed explicit owner acceptance and were accepted on 2026-12-04.
 
-## D1. Specimens: one record per biological individual (owner review)
+## D1. Specimens: one record per biological individual (accepted by owner, 2026-12-04)
 
 **Finding.** The brief lists NC_005129 and DQ316068 as two Asian elephant records. NCBI's RefSeq
 comment says NC_005129.2 "was derived from DQ316068", and the pipeline confirms the two sequences
@@ -20,7 +20,7 @@ al. 2006; NC_000934.1 ← AJ224821.1, Hauf et al. 2000); the pipeline verifies e
 translations equal GenBank; one ambiguous base, `Y`, in MT-ND1 codon 301).
 **Reverse.** Set EF588275.2 `role = "excluded_duplicate"` (or remove it) in `config/specimens.toml`.
 
-## D2. Outgroup: American mastodon, with dugong as sensitivity (owner review)
+## D2. Outgroup: American mastodon, with dugong as sensitivity (accepted by owner, 2026-12-04)
 
 EF632344.1 (*Mammut americanum*) is from the brief's reference paper (Rohland et al. 2007), which
 used it for exactly this purpose. Mastodons (Mammutidae) diverged from elephantids long before the

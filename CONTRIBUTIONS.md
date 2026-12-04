@@ -22,7 +22,7 @@ trailer.
 *To be completed honestly by the owner.* Suggested evidence of your own work:
 
 - [ ] Wrote the project brief and chose the scientific question (`BRIEF.md`).
-- [ ] Reviewed and accepted (or changed) the decisions marked "owner review" in `DECISIONS.md` (D1, D2).
+- [x] Reviewed and accepted the specimen and outgroup decisions in `DECISIONS.md` (D1, D2), 2026-12-04.
 - [ ] Re-ran `make setup && make analyze && make verify && make test` on a clean clone and recorded the result.
 - [ ] Worked through `docs/MENTOR_GUIDE.md`, including the quiz, without looking at the answers.
 - [ ] Made at least one change of your own, e.g. added independent Asian elephant mitogenomes or an AU topology test,
